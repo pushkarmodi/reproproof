@@ -251,6 +251,12 @@ const PAGES: Record<string, [string, () => ReactNode]> = {
   "/post": ["New post", Post],
 };
 
+const GATED = new Set(["/product", "/signup", "/profile", "/post"]);
+function Gate({ children }: { children: ReactNode }) {
+  const d = useData<{ ok: boolean }>("shell");
+  return d ? <>{children}</> : <Loading />;
+}
+
 function Toast() {
   const [on, setOn] = useState(false);
   useEffect(() => {
@@ -284,7 +290,7 @@ export function App() {
         <nav>{Object.entries(PAGES).map(([p, [t]]) => <a key={p} href={p}>{t}</a>)}</nav>
         <h1 data-testid="page-title">{entry?.[0] ?? "Shopbox"}</h1>
       </header>
-      <main>{Page ? <Page /> : <p>Pick a page.</p>}</main>
+      <main>{Page ? GATED.has(location.pathname) ? <Gate><Page /></Gate> : <Page /> : <p>Pick a page.</p>}</main>
       <footer data-testid="site-footer">Shopbox v1.4</footer>
       {flags.hostile.includes("toast") && <Toast />}
     </div>

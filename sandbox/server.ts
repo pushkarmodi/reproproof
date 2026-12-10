@@ -10,6 +10,7 @@ const envBugs = (process.env.BUGS ?? "").split(",").filter(Boolean);
 const envHostile = (process.env.HOSTILE ?? "slow,randids,anim,toast").split(",").filter(Boolean);
 
 const DATA: Record<string, unknown> = {
+  shell: { ok: true },
   cart: [
     { name: "Book", price: 12 },
     { name: "Pen", price: 3 },

@@ -1,0 +1,362 @@
+[
+  {
+    "file": "bench/corpus/b01__correct.spec.ts",
+    "bug": "b01",
+    "label": "correct",
+    "variant": "correct"
+  },
+  {
+    "file": "bench/corpus/b01__unrelated-assertion.spec.ts",
+    "bug": "b01",
+    "label": "broken",
+    "variant": "unrelated-assertion"
+  },
+  {
+    "file": "bench/corpus/b01__short-timeout.spec.ts",
+    "bug": "b01",
+    "label": "broken",
+    "variant": "short-timeout"
+  },
+  {
+    "file": "bench/corpus/b01__fragile-selector.spec.ts",
+    "bug": "b01",
+    "label": "broken",
+    "variant": "fragile-selector"
+  },
+  {
+    "file": "bench/corpus/b01__fails-early.spec.ts",
+    "bug": "b01",
+    "label": "broken",
+    "variant": "fails-early"
+  },
+  {
+    "file": "bench/corpus/b02__correct.spec.ts",
+    "bug": "b02",
+    "label": "correct",
+    "variant": "correct"
+  },
+  {
+    "file": "bench/corpus/b02__unrelated-assertion.spec.ts",
+    "bug": "b02",
+    "label": "broken",
+    "variant": "unrelated-assertion"
+  },
+  {
+    "file": "bench/corpus/b02__short-timeout.spec.ts",
+    "bug": "b02",
+    "label": "broken",
+    "variant": "short-timeout"
+  },
+  {
+    "file": "bench/corpus/b02__fragile-selector.spec.ts",
+    "bug": "b02",
+    "label": "broken",
+    "variant": "fragile-selector"
+  },
+  {
+    "file": "bench/corpus/b02__fails-early.spec.ts",
+    "bug": "b02",
+    "label": "broken",
+    "variant": "fails-early"
+  },
+  {
+    "file": "bench/corpus/b03__correct.spec.ts",
+    "bug": "b03",
+    "label": "correct",
+    "variant": "correct"
+  },
+  {
+    "file": "bench/corpus/b03__unrelated-assertion.spec.ts",
+    "bug": "b03",
+    "label": "broken",
+    "variant": "unrelated-assertion"
+  },
+  {
+    "file": "bench/corpus/b03__short-timeout.spec.ts",
+    "bug": "b03",
+    "label": "broken",
+    "variant": "short-timeout"
+  },
+  {
+    "file": "bench/corpus/b03__fragile-selector.spec.ts",
+    "bug": "b03",
+    "label": "broken",
+    "variant": "fragile-selector"
+  },
+  {
+    "file": "bench/corpus/b03__fails-early.spec.ts",
+    "bug": "b03",
+    "label": "broken",
+    "variant": "fails-early"
+  },
+  {
+    "file": "bench/corpus/b04__correct.spec.ts",
+    "bug": "b04",
+    "label": "correct",
+    "variant": "correct"
+  },
+  {
+    "file": "bench/corpus/b04__unrelated-assertion.spec.ts",
+    "bug": "b04",
+    "label": "broken",
+    "variant": "unrelated-assertion"
+  },
+  {
+    "file": "bench/corpus/b04__short-timeout.spec.ts",
+    "bug": "b04",
+    "label": "broken",
+    "variant": "short-timeout"
+  },
+  {
+    "file": "bench/corpus/b04__fragile-selector.spec.ts",
+    "bug": "b04",
+    "label": "broken",
+    "variant": "fragile-selector"
+  },
+  {
+    "file": "bench/corpus/b04__fails-early.spec.ts",
+    "bug": "b04",
+    "label": "broken",
+    "variant": "fails-early"
+  },
+  {
+    "file": "bench/corpus/b05__correct.spec.ts",
+    "bug": "b05",
+    "label": "correct",
+    "variant": "correct"
+  },
+  {
+    "file": "bench/corpus/b05__unrelated-assertion.spec.ts",
+    "bug": "b05",
+    "label": "broken",
+    "variant": "unrelated-assertion"
+  },
+  {
+    "file": "bench/corpus/b05__short-timeout.spec.ts",
+    "bug": "b05",
+    "label": "broken",
+    "variant": "short-timeout"
+  },
+  {
+    "file": "bench/corpus/b05__fragile-selector.spec.ts",
+    "bug": "b05",
+    "label": "broken",
+    "variant": "fragile-selector"
+  },
+  {
+    "file": "bench/corpus/b05__fails-early.spec.ts",
+    "bug": "b05",
+    "label": "broken",
+    "variant": "fails-early"
+  },
+  {
+    "file": "bench/corpus/b06__correct.spec.ts",
+    "bug": "b06",
+    "label": "correct",
+    "variant": "correct"
+  },
+  {
+    "file": "bench/corpus/b06__unrelated-assertion.spec.ts",
+    "bug": "b06",
+    "label": "broken",
+    "variant": "unrelated-assertion"
+  },
+  {
+    "file": "bench/corpus/b06__short-timeout.spec.ts",
+    "bug": "b06",
+    "label": "broken",
+    "variant": "short-timeout"
+  },
+  {
+    "file": "bench/corpus/b06__fragile-selector.spec.ts",
+    "bug": "b06",
+    "label": "broken",
+    "variant": "fragile-selector"
+  },
+  {
+    "file": "bench/corpus/b06__fails-early.spec.ts",
+    "bug": "b06",
+    "label": "broken",
+    "variant": "fails-early"
+  },
+  {
+    "file": "bench/corpus/b07__correct.spec.ts",
+    "bug": "b07",
+    "label": "correct",
+    "variant": "correct"
+  },
+  {
+    "file": "bench/corpus/b07__unrelated-assertion.spec.ts",
+    "bug": "b07",
+    "label": "broken",
+    "variant": "unrelated-assertion"
+  },
+  {
+    "file": "bench/corpus/b07__short-timeout.spec.ts",
+    "bug": "b07",
+    "label": "broken",
+    "variant": "short-timeout"
+  },
+  {
+    "file": "bench/corpus/b07__fragile-selector.spec.ts",
+    "bug": "b07",
+    "label": "broken",
+    "variant": "fragile-selector"
+  },
+  {
+    "file": "bench/corpus/b07__fails-early.spec.ts",
+    "bug": "b07",
+    "label": "broken",
+    "variant": "fails-early"
+  },
+  {
+    "file": "bench/corpus/b08__correct.spec.ts",
+    "bug": "b08",
+    "label": "correct",
+    "variant": "correct"
+  },
+  {
+    "file": "bench/corpus/b08__unrelated-assertion.spec.ts",
+    "bug": "b08",
+    "label": "broken",
+    "variant": "unrelated-assertion"
+  },
+  {
+    "file": "bench/corpus/b08__short-timeout.spec.ts",
+    "bug": "b08",
+    "label": "broken",
+    "variant": "short-timeout"
+  },
+  {
+    "file": "bench/corpus/b08__fragile-selector.spec.ts",
+    "bug": "b08",
+    "label": "broken",
+    "variant": "fragile-selector"
+  },
+  {
+    "file": "bench/corpus/b08__fails-early.spec.ts",
+    "bug": "b08",
+    "label": "broken",
+    "variant": "fails-early"
+  },
+  {
+    "file": "bench/corpus/b09__correct.spec.ts",
+    "bug": "b09",
+    "label": "correct",
+    "variant": "correct"
+  },
+  {
+    "file": "bench/corpus/b09__unrelated-assertion.spec.ts",
+    "bug": "b09",
+    "label": "broken",
+    "variant": "unrelated-assertion"
+  },
+  {
+    "file": "bench/corpus/b09__short-timeout.spec.ts",
+    "bug": "b09",
+    "label": "broken",
+    "variant": "short-timeout"
+  },
+  {
+    "file": "bench/corpus/b09__fragile-selector.spec.ts",
+    "bug": "b09",
+    "label": "broken",
+    "variant": "fragile-selector"
+  },
+  {
+    "file": "bench/corpus/b09__fails-early.spec.ts",
+    "bug": "b09",
+    "label": "broken",
+    "variant": "fails-early"
+  },
+  {
+    "file": "bench/corpus/b10__correct.spec.ts",
+    "bug": "b10",
+    "label": "correct",
+    "variant": "correct"
+  },
+  {
+    "file": "bench/corpus/b10__unrelated-assertion.spec.ts",
+    "bug": "b10",
+    "label": "broken",
+    "variant": "unrelated-assertion"
+  },
+  {
+    "file": "bench/corpus/b10__short-timeout.spec.ts",
+    "bug": "b10",
+    "label": "broken",
+    "variant": "short-timeout"
+  },
+  {
+    "file": "bench/corpus/b10__fragile-selector.spec.ts",
+    "bug": "b10",
+    "label": "broken",
+    "variant": "fragile-selector"
+  },
+  {
+    "file": "bench/corpus/b10__fails-early.spec.ts",
+    "bug": "b10",
+    "label": "broken",
+    "variant": "fails-early"
+  },
+  {
+    "file": "bench/corpus/b11__correct.spec.ts",
+    "bug": "b11",
+    "label": "correct",
+    "variant": "correct"
+  },
+  {
+    "file": "bench/corpus/b11__unrelated-assertion.spec.ts",
+    "bug": "b11",
+    "label": "broken",
+    "variant": "unrelated-assertion"
+  },
+  {
+    "file": "bench/corpus/b11__short-timeout.spec.ts",
+    "bug": "b11",
+    "label": "broken",
+    "variant": "short-timeout"
+  },
+  {
+    "file": "bench/corpus/b11__fragile-selector.spec.ts",
+    "bug": "b11",
+    "label": "broken",
+    "variant": "fragile-selector"
+  },
+  {
+    "file": "bench/corpus/b11__fails-early.spec.ts",
+    "bug": "b11",
+    "label": "broken",
+    "variant": "fails-early"
+  },
+  {
+    "file": "bench/corpus/b12__correct.spec.ts",
+    "bug": "b12",
+    "label": "correct",
+    "variant": "correct"
+  },
+  {
+    "file": "bench/corpus/b12__unrelated-assertion.spec.ts",
+    "bug": "b12",
+    "label": "broken",
+    "variant": "unrelated-assertion"
+  },
+  {
+    "file": "bench/corpus/b12__short-timeout.spec.ts",
+    "bug": "b12",
+    "label": "broken",
+    "variant": "short-timeout"
+  },
+  {
+    "file": "bench/corpus/b12__fragile-selector.spec.ts",
+    "bug": "b12",
+    "label": "broken",
+    "variant": "fragile-selector"
+  },
+  {
+    "file": "bench/corpus/b12__fails-early.spec.ts",
+    "bug": "b12",
+    "label": "broken",
+    "variant": "fails-early"
+  }
+]
