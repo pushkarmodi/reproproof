@@ -1,0 +1,11 @@
+{
+  "id": "b04",
+  "route": "/search",
+  "issue": "Searching for apple finds nothing, but we definitely sell apple stuff.",
+  "element": {
+    "testid": "result-count"
+  },
+  "wrong": "0 results",
+  "right": "2 results",
+  "request": null
+}

@@ -1,0 +1,11 @@
+{
+  "id": "b03",
+  "route": "/product",
+  "issue": "The quantity jumps by too much when I keep pressing the plus button.",
+  "element": {
+    "testid": "qty"
+  },
+  "wrong": "4",
+  "right": "3",
+  "request": null
+}

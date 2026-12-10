@@ -1,0 +1,11 @@
+{
+  "id": "b05",
+  "route": "/signup",
+  "issue": "It says my email is invalid but it's a real address that works.",
+  "element": {
+    "testid": "email-error"
+  },
+  "wrong": "Invalid email",
+  "right": "(absent)",
+  "request": null
+}

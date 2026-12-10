@@ -1,0 +1,11 @@
+{
+  "id": "b08",
+  "route": "/settings",
+  "issue": "I turned on dark mode and saved, but it's gone after I come back.",
+  "element": {
+    "testid": "dark-toggle"
+  },
+  "wrong": "unchecked",
+  "right": "checked",
+  "request": null
+}

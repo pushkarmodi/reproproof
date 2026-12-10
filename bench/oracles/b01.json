@@ -1,0 +1,11 @@
+{
+  "id": "b01",
+  "route": "/cart",
+  "issue": "Removing an item sometimes leaves the cart total wrong.",
+  "element": {
+    "testid": "cart-total"
+  },
+  "wrong": "$40.00",
+  "right": "$37.00",
+  "request": null
+}

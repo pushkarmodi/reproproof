@@ -1,0 +1,11 @@
+{
+  "id": "b07",
+  "route": "/table",
+  "issue": "Sorting by price puts the wrong thing at the top.",
+  "element": {
+    "testid": "first-row"
+  },
+  "wrong": "Book",
+  "right": "Pen",
+  "request": null
+}

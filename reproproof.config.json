@@ -1,0 +1,10 @@
+{
+  "model": null,
+  "stepBudget": 40,
+  "generationsPerBug": 3,
+  "runs": { "buggy": 3, "fixed": 3 },
+  "concurrency": 4,
+  "ports": { "sandbox": 4100, "buggy": 4101, "fixed": 4102 },
+  "timeouts": { "testMs": 40000, "actionMs": 8000, "expectMs": 8000 },
+  "hostile": { "slowMinMs": 1000, "slowMaxMs": 3000 }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "b02",
+  "route": "/checkout",
+  "issue": "I used my SAVE10 code and the discount looked tiny, not 10%.",
+  "element": {
+    "testid": "order-total"
+  },
+  "wrong": "$99.00",
+  "right": "$90.00",
+  "request": null
+}

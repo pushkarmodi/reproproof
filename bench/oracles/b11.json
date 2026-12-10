@@ -1,0 +1,16 @@
+{
+  "id": "b11",
+  "route": "/profile",
+  "issue": "I can't save my name when it has an apostrophe in it.",
+  "element": {
+    "testid": "save-status"
+  },
+  "wrong": "Error: invalid name",
+  "right": "Saved",
+  "request": {
+    "method": "POST",
+    "url": "/api/profile",
+    "wrongStatus": 400,
+    "rightStatus": 200
+  }
+}

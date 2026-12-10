@@ -1,0 +1,11 @@
+{
+  "id": "b10",
+  "route": "/tasks",
+  "issue": "I deleted one task and a different one vanished.",
+  "element": {
+    "testid": "task-row-write-docs"
+  },
+  "wrong": "1",
+  "right": "0",
+  "request": null
+}

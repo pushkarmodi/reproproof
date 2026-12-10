@@ -1,0 +1,11 @@
+{
+  "id": "b12",
+  "route": "/post",
+  "issue": "The character counter is always one higher than what I typed.",
+  "element": {
+    "testid": "char-counter"
+  },
+  "wrong": "6/140",
+  "right": "5/140",
+  "request": null
+}

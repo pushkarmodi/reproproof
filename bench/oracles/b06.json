@@ -1,0 +1,11 @@
+{
+  "id": "b06",
+  "route": "/list",
+  "issue": "Pressing Next on the catalog seems to skip a page.",
+  "element": {
+    "testid": "page-indicator"
+  },
+  "wrong": "Page 3 of 3",
+  "right": "Page 2 of 3",
+  "request": null
+}
