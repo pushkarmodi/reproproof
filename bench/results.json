@@ -43,6 +43,6 @@
   },
   "generated": {
     "status": "pending",
-    "reason": "bench/generated is empty: milestone M4 (Claude test generation) did not run"
+    "reason": "bench/generated is empty: the generator is implemented but has not been run against the live API"
   }
 }

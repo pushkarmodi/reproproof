@@ -10,7 +10,9 @@
     "corpus": "tsx scripts/build-corpus.ts && tsx scripts/run-corpus.ts",
     "bench": "tsx scripts/bench.ts",
     "report": "tsx scripts/report.ts",
-    "verify": "tsx src/cli.ts"
+    "verify": "tsx src/cli.ts",
+    "generate": "tsx src/generate-cli.ts",
+    "generate:bench": "tsx src/generate-cli.ts --no-verify"
   },
   "keywords": [],
   "author": "",

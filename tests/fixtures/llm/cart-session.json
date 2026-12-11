@@ -1,0 +1,10 @@
+[
+  { "usage": { "input_tokens": 900, "output_tokens": 40 },
+    "content": [{ "type": "tool_use", "id": "tu_1", "name": "goto", "input": { "path": "/cart" } }] },
+  { "usage": { "input_tokens": 1000, "output_tokens": 55 },
+    "content": [{ "type": "text", "text": "Let me look at the page." }, { "type": "tool_use", "id": "tu_2", "name": "snapshot", "input": {} }] },
+  { "usage": { "input_tokens": 1500, "output_tokens": 60 },
+    "content": [{ "type": "tool_use", "id": "tu_3", "name": "click", "input": { "target": "button:Remove Pen" } }] },
+  { "usage": { "input_tokens": 1700, "output_tokens": 300 },
+    "content": [{ "type": "tool_use", "id": "tu_4", "name": "submit_test", "input": { "code": "import { test, expect } from \"@playwright/test\";\ntest(\"cart total\", async ({ page }) => {\n  await page.goto(\"/cart\");\n  await page.getByRole(\"button\", { name: \"Remove Pen\" }).click();\n  await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$37.00\");\n});\n" } }] }
+]

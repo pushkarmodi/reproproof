@@ -56,7 +56,7 @@ const corpus = { ...score(corpusRows), groundTruthAgreesWithLabels: `${agree}/${
 let generated: Record<string, unknown>;
 const genFiles = existsSync("bench/generated") ? readdirSync("bench/generated").filter((f) => f.endsWith(".spec.ts")) : [];
 if (genFiles.length === 0) {
-  generated = { status: "pending", reason: "bench/generated is empty: milestone M4 (Claude test generation) did not run" };
+  generated = { status: "pending", reason: "bench/generated is empty: the generator is implemented but has not been run against the live API" };
 } else {
   const items = genFiles.map((f) => ({ file: `bench/generated/${f}`, bug: f.split("__")[0] }));
   const res = await verifySuite(items);

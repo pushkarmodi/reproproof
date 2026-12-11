@@ -58,7 +58,7 @@ Caveat: the 48 broken tests are built by deterministic mutations that are all re
 
 ### AI-generated tests
 
-${g.status === "pending" ? `**Pending.** ${g.reason}. No generated-test number is reported because none was measured. To fill it in, set \`ANTHROPIC_API_KEY\`, implement/run M4 and then \`npm run bench\`.` : `See \`bench/results.json\` (\`generated\`).`}
+${g.status === "pending" ? `**Pending.** ${g.reason}. No generated-test number is reported. To measure it, set \`ANTHROPIC_API_KEY\`, run \`npm run generate:bench\` and then \`npm run bench\`.` : `See \`bench/results.json\` (\`generated\`).`}
 
 ## Quick start
 
@@ -79,7 +79,15 @@ export CLAUDE_MODEL=<model id>        # optional; default is the newest Sonnet f
 
 \`.env.example\` lists the variables. \`.env\` is git-ignored. Do not commit a key.
 
-**Status of the Claude stage: not implemented and unmeasured.** In this release no code calls the Anthropic API yet, so setting the key changes nothing today. \`bench/generated/\` is empty and no AI-generated-test result is reported. Once the generator exists, \`npm run bench\` will score tests in \`bench/generated/\` automatically.
+**Status of the Claude stage: implemented, but NOT yet benchmarked against the live API.** The code uses the official \`@anthropic-ai/sdk\` (Messages API with tool use). It is covered by unit tests that use a mocked client and recorded-style fixtures (\`tests/generator.test.ts\`), and its browser tools were checked against the sandbox. It has never been run with a real key, so no AI-generated-test result is reported and \`bench/generated/\` is empty. Without a key the commands below exit with a clear message.
+
+\`\`\`
+npm run generate -- --bug b01      # generate + verify loop: explore, write a test, verify it (red 3x, right reason, green 3x on the fix), retry up to 3 times with the verdict as feedback; accepted tests go to bench/accepted/
+npm run generate:bench             # one-shot, 3 tests per bug into bench/generated/ (+ log.json with steps and tokens), no retries
+npm run bench && npm run report    # scores bench/generated/ with both rules and fills in the generated-test section
+\`\`\`
+
+The explorer has a step budget (default 40, in \`reproproof.config.json\`) and tools \`goto\`, \`click\`, \`fill\`, \`snapshot\` (ARIA tree), \`console\`, \`network\`. Token usage and steps are logged per test; cost in dollars is not computed.
 
 ## Usage
 
@@ -106,6 +114,6 @@ Settings (runs, ports, timeouts, step budget, model) are in \`reproproof.config.
 - The sandbox is 12 small bugs in one synthetic app with 4 hostile behaviours. Results do not transfer to real apps without more evaluation.
 - "Earlier step passed" is checked through the error count: a test that continues after a failed soft assertion is rejected; hard failures stop the test, so they are the only recorded error.
 - The corpus reflects our mutations, not real-world tool output (see caveat above).
-- Generation (M4) is not implemented in this run: no \`ANTHROPIC_API_KEY\` was available.
+- Generation (M4) is implemented and unit-tested with a mocked client, but has not been benchmarked against the live Anthropic API. Prompt quality, success rates and cost are unknown.
 `);
 console.log("wrote report/index.html and README.md");
