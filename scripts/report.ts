@@ -60,6 +60,27 @@ Caveat: the 48 broken tests are built by deterministic mutations that are all re
 
 ${g.status === "pending" ? `**Pending.** ${g.reason}. No generated-test number is reported because none was measured. To fill it in, set \`ANTHROPIC_API_KEY\`, implement/run M4 and then \`npm run bench\`.` : `See \`bench/results.json\` (\`generated\`).`}
 
+## Quick start
+
+\`\`\`
+npm install && npx playwright install chromium
+\`\`\`
+
+The verifier, the corpus and the corpus benchmark need **no API key**.
+
+### Bring your own Anthropic key
+
+The Claude test-generation stage (M4) uses your own key. It is read only from the \`ANTHROPIC_API_KEY\` environment variable:
+
+\`\`\`
+export ANTHROPIC_API_KEY=sk-ant-...   # your key from console.anthropic.com
+export CLAUDE_MODEL=<model id>        # optional; default is the newest Sonnet from GET /v1/models
+\`\`\`
+
+\`.env.example\` lists the variables. \`.env\` is git-ignored. Do not commit a key.
+
+**Status of the Claude stage: not implemented and unmeasured.** In this release no code calls the Anthropic API yet, so setting the key changes nothing today. \`bench/generated/\` is empty and no AI-generated-test result is reported. Once the generator exists, \`npm run bench\` will score tests in \`bench/generated/\` automatically.
+
 ## Usage
 
 \`\`\`

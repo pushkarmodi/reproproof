@@ -3,3 +3,4 @@ sandbox/dist
 .tmp
 test-results
 playwright-report
+.env
