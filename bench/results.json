@@ -1,0 +1,48 @@
+{
+  "note": "baseline = the documented single-run rule (red on first run = Reproduced), re-implemented here; it is not Vera's product.",
+  "corpus": {
+    "total": 60,
+    "trueRepros": 12,
+    "baseline": {
+      "accepted": 60,
+      "trueAccepts": 12,
+      "falseAccepts": 48,
+      "falseRejects": 0
+    },
+    "reproproof": {
+      "accepted": 12,
+      "trueAccepts": 12,
+      "falseAccepts": 0,
+      "falseRejects": 0
+    },
+    "headline": {
+      "baselineMarkedReproduced": 60,
+      "ofThoseWrongReason": 48,
+      "reproproofRejectedOfThose": 48,
+      "reproproofKeptTrueRepros": 12,
+      "trueRepros": 12
+    },
+    "groundTruthAgreesWithLabels": "60/60",
+    "verdictsByVariant": {
+      "correct": {
+        "VERIFIED": 12
+      },
+      "unrelated-assertion": {
+        "WRONG_REASON": 12
+      },
+      "short-timeout": {
+        "WRONG_REASON": 12
+      },
+      "fragile-selector": {
+        "WRONG_REASON": 12
+      },
+      "fails-early": {
+        "WRONG_REASON": 12
+      }
+    }
+  },
+  "generated": {
+    "status": "pending",
+    "reason": "bench/generated is empty: milestone M4 (Claude test generation) did not run"
+  }
+}

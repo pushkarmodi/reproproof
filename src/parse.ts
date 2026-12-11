@@ -19,7 +19,7 @@ function firstResult(report: PwReport): PwResult | null {
 }
 
 export function classify(message: string): FailureKind {
-  const m = stripAnsi(message);
+  const m = stripAnsi(message).split(/\n\s*Call log:/)[0];
   if (/^(Error: )?expect\(/.test(m)) {
     if (/Received:\s*<element\(s\) not found>/.test(m)) return "locator_not_found";
     return "assertion";

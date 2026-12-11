@@ -30,6 +30,8 @@ describe("parseReport", () => {
     expect(CLICK_TIMEOUT.kind).toBe("timeout");
     expect(NOT_FOUND.kind).toBe("locator_not_found");
     expect(NAV.kind).toBe("navigation");
+    const withLog = parseReport(report("failed", "Error: locator.click: Timeout 150ms exceeded.\nCall log:\n  - waiting for scheduled navigations to finish"));
+    expect(withLog.kind).toBe("timeout");
   });
   it("handles unparsable output", () => {
     expect(parseReport("").status).toBe("failed");

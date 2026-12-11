@@ -9,7 +9,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 12524,
+        "durationMs": 11983,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('cart-total')\nExpected: \"$37.00\"\nReceived: \"$40.00\"\nTimeout:  8000ms",
@@ -21,7 +21,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 12340,
+        "durationMs": 11296,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('cart-total')\nExpected: \"$37.00\"\nReceived: \"$40.00\"\nTimeout:  8000ms",
@@ -33,7 +33,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11347,
+        "durationMs": 11317,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('cart-total')\nExpected: \"$37.00\"\nReceived: \"$40.00\"\nTimeout:  8000ms",
@@ -47,17 +47,17 @@
     "fixedRuns": [
       {
         "status": "passed",
-        "durationMs": 3331,
+        "durationMs": 3316,
         "errorCount": 0
       },
       {
         "status": "passed",
-        "durationMs": 3390,
+        "durationMs": 3846,
         "errorCount": 0
       },
       {
         "status": "passed",
-        "durationMs": 3823,
+        "durationMs": 3376,
         "errorCount": 0
       }
     ],
@@ -73,465 +73,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 11493,
-        "errorCount": 1,
-        "kind": "assertion",
-        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
-        "locator": "getByTestId('site-footer')",
-        "expected": "Shopbox v2.0",
-        "received": "Shopbox v1.4",
-        "line": 9,
-        "matchesSymptom": false
-      },
-      {
-        "status": "failed",
-        "durationMs": 11334,
-        "errorCount": 1,
-        "kind": "assertion",
-        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
-        "locator": "getByTestId('site-footer')",
-        "expected": "Shopbox v2.0",
-        "received": "Shopbox v1.4",
-        "line": 9,
-        "matchesSymptom": false
-      },
-      {
-        "status": "failed",
-        "durationMs": 11834,
-        "errorCount": 1,
-        "kind": "assertion",
-        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
-        "locator": "getByTestId('site-footer')",
-        "expected": "Shopbox v2.0",
-        "received": "Shopbox v1.4",
-        "line": 9,
-        "matchesSymptom": false
-      }
-    ],
-    "fixedRuns": [],
-    "baselineReproduced": true
-  },
-  {
-    "file": "bench/corpus/b01__short-timeout.spec.ts",
-    "bug": "b01",
-    "label": "broken",
-    "variant": "short-timeout",
-    "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: timeout",
-    "buggyRuns": [
-      {
-        "status": "failed",
-        "durationMs": 2181,
-        "errorCount": 1,
-        "kind": "timeout",
-        "message": "TimeoutError: locator.click: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Remove Pen' })\n    - locator resolved to <button id=\"btn-remove-pen-vyro\">Remove Pen</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not stable\n    - retrying click action\n    - waiting 20ms\n    - waiting for element to be visible, enabled and stable\n    - element is not stable\n  - retrying click action\n    - waiting 100ms\n\n\n   6 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$40.00\");\n   7 |   // @step\n>",
-        "line": 8,
-        "matchesSymptom": false
-      },
-      {
-        "status": "failed",
-        "durationMs": 1562,
-        "errorCount": 1,
-        "kind": "timeout",
-        "message": "TimeoutError: locator.click: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Remove Pen' })\n    - locator resolved to <button id=\"btn-remove-pen-xv3t\">Remove Pen</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not stable\n    - retrying click action\n    - waiting 20ms\n    - waiting for element to be visible, enabled and stable\n    - element is not stable\n  - retrying click action\n    - waiting 100ms\n\n\n   6 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$40.00\");\n   7 |   // @step\n>",
-        "line": 8,
-        "matchesSymptom": false
-      },
-      {
-        "status": "failed",
-        "durationMs": 2072,
-        "errorCount": 1,
-        "kind": "timeout",
-        "message": "TimeoutError: locator.click: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Remove Pen' })\n    - locator resolved to <button id=\"btn-remove-pen-km3j\">Remove Pen</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not stable\n    - retrying click action\n    - waiting 20ms\n    - waiting for element to be visible, enabled and stable\n    - element is not stable\n  - retrying click action\n    - waiting 100ms\n\n\n   6 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$40.00\");\n   7 |   // @step\n>",
-        "line": 8,
-        "matchesSymptom": false
-      }
-    ],
-    "fixedRuns": [],
-    "baselineReproduced": true
-  },
-  {
-    "file": "bench/corpus/b01__fragile-selector.spec.ts",
-    "bug": "b01",
-    "label": "broken",
-    "variant": "fragile-selector",
-    "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: timeout",
-    "buggyRuns": [
-      {
-        "status": "failed",
-        "durationMs": 10101,
-        "errorCount": 1,
-        "kind": "timeout",
-        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$40.00\");\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$37.00\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b01__fragile-selector.spec.ts:7:43",
-        "line": 7,
-        "matchesSymptom": false
-      },
-      {
-        "status": "failed",
-        "durationMs": 10443,
-        "errorCount": 1,
-        "kind": "timeout",
-        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$40.00\");\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$37.00\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b01__fragile-selector.spec.ts:7:43",
-        "line": 7,
-        "matchesSymptom": false
-      },
-      {
-        "status": "failed",
-        "durationMs": 10433,
-        "errorCount": 1,
-        "kind": "timeout",
-        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$40.00\");\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$37.00\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b01__fragile-selector.spec.ts:7:43",
-        "line": 7,
-        "matchesSymptom": false
-      }
-    ],
-    "fixedRuns": [],
-    "baselineReproduced": true
-  },
-  {
-    "file": "bench/corpus/b01__fails-early.spec.ts",
-    "bug": "b01",
-    "label": "broken",
-    "variant": "fails-early",
-    "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: navigation",
-    "buggyRuns": [
-      {
-        "status": "failed",
-        "durationMs": 9925,
-        "errorCount": 1,
-        "kind": "navigation",
-        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/cart\");\n  5 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$40.00\");\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Remove Pen\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b01__fails-early.spec.ts:6:62",
-        "line": 6,
-        "matchesSymptom": false
-      },
-      {
-        "status": "failed",
-        "durationMs": 10457,
-        "errorCount": 1,
-        "kind": "navigation",
-        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/cart\");\n  5 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$40.00\");\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Remove Pen\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b01__fails-early.spec.ts:6:62",
-        "line": 6,
-        "matchesSymptom": false
-      },
-      {
-        "status": "failed",
-        "durationMs": 11440,
-        "errorCount": 1,
-        "kind": "navigation",
-        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/cart\");\n  5 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$40.00\");\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Remove Pen\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b01__fails-early.spec.ts:6:62",
-        "line": 6,
-        "matchesSymptom": false
-      }
-    ],
-    "fixedRuns": [],
-    "baselineReproduced": true
-  },
-  {
-    "file": "bench/corpus/b02__correct.spec.ts",
-    "bug": "b02",
-    "label": "correct",
-    "variant": "correct",
-    "verdict": "VERIFIED",
-    "reason": "red 3/3 on the bug at the symptom element, green 3/3 on the fix",
-    "buggyRuns": [
-      {
-        "status": "failed",
-        "durationMs": 11341,
-        "errorCount": 1,
-        "kind": "assertion",
-        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('order-total')\nExpected: \"$90.00\"\nReceived: \"$99.00\"\nTimeout:  8000ms",
-        "locator": "getByTestId('order-total')",
-        "expected": "$90.00",
-        "received": "$99.00",
-        "line": 9,
-        "matchesSymptom": true
-      },
-      {
-        "status": "failed",
-        "durationMs": 11334,
-        "errorCount": 1,
-        "kind": "assertion",
-        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('order-total')\nExpected: \"$90.00\"\nReceived: \"$99.00\"\nTimeout:  8000ms",
-        "locator": "getByTestId('order-total')",
-        "expected": "$90.00",
-        "received": "$99.00",
-        "line": 9,
-        "matchesSymptom": true
-      },
-      {
-        "status": "failed",
-        "durationMs": 11333,
-        "errorCount": 1,
-        "kind": "assertion",
-        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('order-total')\nExpected: \"$90.00\"\nReceived: \"$99.00\"\nTimeout:  8000ms",
-        "locator": "getByTestId('order-total')",
-        "expected": "$90.00",
-        "received": "$99.00",
-        "line": 9,
-        "matchesSymptom": true
-      }
-    ],
-    "fixedRuns": [
-      {
-        "status": "passed",
-        "durationMs": 3816,
-        "errorCount": 0
-      },
-      {
-        "status": "passed",
-        "durationMs": 3334,
-        "errorCount": 0
-      },
-      {
-        "status": "passed",
-        "durationMs": 3330,
-        "errorCount": 0
-      }
-    ],
-    "baselineReproduced": true
-  },
-  {
-    "file": "bench/corpus/b02__unrelated-assertion.spec.ts",
-    "bug": "b02",
-    "label": "broken",
-    "variant": "unrelated-assertion",
-    "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: assertion on getByTestId('site-footer')",
-    "buggyRuns": [
-      {
-        "status": "failed",
-        "durationMs": 11312,
-        "errorCount": 1,
-        "kind": "assertion",
-        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
-        "locator": "getByTestId('site-footer')",
-        "expected": "Shopbox v2.0",
-        "received": "Shopbox v1.4",
-        "line": 9,
-        "matchesSymptom": false
-      },
-      {
-        "status": "failed",
-        "durationMs": 11327,
-        "errorCount": 1,
-        "kind": "assertion",
-        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
-        "locator": "getByTestId('site-footer')",
-        "expected": "Shopbox v2.0",
-        "received": "Shopbox v1.4",
-        "line": 9,
-        "matchesSymptom": false
-      },
-      {
-        "status": "failed",
-        "durationMs": 11320,
-        "errorCount": 1,
-        "kind": "assertion",
-        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
-        "locator": "getByTestId('site-footer')",
-        "expected": "Shopbox v2.0",
-        "received": "Shopbox v1.4",
-        "line": 9,
-        "matchesSymptom": false
-      }
-    ],
-    "fixedRuns": [],
-    "baselineReproduced": true
-  },
-  {
-    "file": "bench/corpus/b02__short-timeout.spec.ts",
-    "bug": "b02",
-    "label": "broken",
-    "variant": "short-timeout",
-    "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: navigation",
-    "buggyRuns": [
-      {
-        "status": "failed",
-        "durationMs": 247,
-        "errorCount": 1,
-        "kind": "navigation",
-        "message": "TimeoutError: locator.fill: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByTestId('coupon-input')\n\n\n  4 |   await page.goto(\"/checkout\");\n  5 |   page.setDefaultTimeout(150);\n> 6 |   await page.getByTestId(\"coupon-input\").fill(\"SAVE10\");\n    |                                          ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Apply\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b02__short-timeout.spec.ts:6:42",
-        "line": 6,
-        "matchesSymptom": false
-      },
-      {
-        "status": "failed",
-        "durationMs": 246,
-        "errorCount": 1,
-        "kind": "navigation",
-        "message": "TimeoutError: locator.fill: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByTestId('coupon-input')\n\n\n  4 |   await page.goto(\"/checkout\");\n  5 |   page.setDefaultTimeout(150);\n> 6 |   await page.getByTestId(\"coupon-input\").fill(\"SAVE10\");\n    |                                          ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Apply\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b02__short-timeout.spec.ts:6:42",
-        "line": 6,
-        "matchesSymptom": false
-      },
-      {
-        "status": "failed",
-        "durationMs": 271,
-        "errorCount": 1,
-        "kind": "navigation",
-        "message": "TimeoutError: locator.fill: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByTestId('coupon-input')\n\n\n  4 |   await page.goto(\"/checkout\");\n  5 |   page.setDefaultTimeout(150);\n> 6 |   await page.getByTestId(\"coupon-input\").fill(\"SAVE10\");\n    |                                          ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Apply\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b02__short-timeout.spec.ts:6:42",
-        "line": 6,
-        "matchesSymptom": false
-      }
-    ],
-    "fixedRuns": [],
-    "baselineReproduced": true
-  },
-  {
-    "file": "bench/corpus/b02__fragile-selector.spec.ts",
-    "bug": "b02",
-    "label": "broken",
-    "variant": "fragile-selector",
-    "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: timeout",
-    "buggyRuns": [
-      {
-        "status": "failed",
-        "durationMs": 10445,
-        "errorCount": 1,
-        "kind": "timeout",
-        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await page.getByTestId(\"coupon-input\").fill(\"SAVE10\");\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"order-total\")).toHaveText(\"$90.00\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b02__fragile-selector.spec.ts:7:43",
-        "line": 7,
-        "matchesSymptom": false
-      },
-      {
-        "status": "failed",
-        "durationMs": 9422,
-        "errorCount": 1,
-        "kind": "timeout",
-        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await page.getByTestId(\"coupon-input\").fill(\"SAVE10\");\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"order-total\")).toHaveText(\"$90.00\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b02__fragile-selector.spec.ts:7:43",
-        "line": 7,
-        "matchesSymptom": false
-      },
-      {
-        "status": "failed",
-        "durationMs": 10917,
-        "errorCount": 1,
-        "kind": "timeout",
-        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await page.getByTestId(\"coupon-input\").fill(\"SAVE10\");\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"order-total\")).toHaveText(\"$90.00\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b02__fragile-selector.spec.ts:7:43",
-        "line": 7,
-        "matchesSymptom": false
-      }
-    ],
-    "fixedRuns": [],
-    "baselineReproduced": true
-  },
-  {
-    "file": "bench/corpus/b02__fails-early.spec.ts",
-    "bug": "b02",
-    "label": "broken",
-    "variant": "fails-early",
-    "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: navigation",
-    "buggyRuns": [
-      {
-        "status": "failed",
-        "durationMs": 9910,
-        "errorCount": 1,
-        "kind": "navigation",
-        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/checkout\");\n  5 |   await page.getByTestId(\"coupon-input\").fill(\"SAVE10\");\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Apply\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b02__fails-early.spec.ts:6:62",
-        "line": 6,
-        "matchesSymptom": false
-      },
-      {
-        "status": "failed",
-        "durationMs": 10927,
-        "errorCount": 1,
-        "kind": "navigation",
-        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/checkout\");\n  5 |   await page.getByTestId(\"coupon-input\").fill(\"SAVE10\");\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Apply\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b02__fails-early.spec.ts:6:62",
-        "line": 6,
-        "matchesSymptom": false
-      },
-      {
-        "status": "failed",
-        "durationMs": 10939,
-        "errorCount": 1,
-        "kind": "navigation",
-        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/checkout\");\n  5 |   await page.getByTestId(\"coupon-input\").fill(\"SAVE10\");\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Apply\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b02__fails-early.spec.ts:6:62",
-        "line": 6,
-        "matchesSymptom": false
-      }
-    ],
-    "fixedRuns": [],
-    "baselineReproduced": true
-  },
-  {
-    "file": "bench/corpus/b03__correct.spec.ts",
-    "bug": "b03",
-    "label": "correct",
-    "variant": "correct",
-    "verdict": "VERIFIED",
-    "reason": "red 3/3 on the bug at the symptom element, green 3/3 on the fix",
-    "buggyRuns": [
-      {
-        "status": "failed",
-        "durationMs": 12367,
-        "errorCount": 1,
-        "kind": "assertion",
-        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('qty')\nExpected: \"3\"\nReceived: \"4\"\nTimeout:  8000ms",
-        "locator": "getByTestId('qty')",
-        "expected": "3",
-        "received": "4",
-        "line": 9,
-        "matchesSymptom": true
-      },
-      {
-        "status": "failed",
-        "durationMs": 11357,
-        "errorCount": 1,
-        "kind": "assertion",
-        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('qty')\nExpected: \"3\"\nReceived: \"4\"\nTimeout:  8000ms",
-        "locator": "getByTestId('qty')",
-        "expected": "3",
-        "received": "4",
-        "line": 9,
-        "matchesSymptom": true
-      },
-      {
-        "status": "failed",
-        "durationMs": 11382,
-        "errorCount": 1,
-        "kind": "assertion",
-        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('qty')\nExpected: \"3\"\nReceived: \"4\"\nTimeout:  8000ms",
-        "locator": "getByTestId('qty')",
-        "expected": "3",
-        "received": "4",
-        "line": 9,
-        "matchesSymptom": true
-      }
-    ],
-    "fixedRuns": [
-      {
-        "status": "passed",
-        "durationMs": 3366,
-        "errorCount": 0
-      },
-      {
-        "status": "passed",
-        "durationMs": 3377,
-        "errorCount": 0
-      },
-      {
-        "status": "passed",
-        "durationMs": 3351,
-        "errorCount": 0
-      }
-    ],
-    "baselineReproduced": true
-  },
-  {
-    "file": "bench/corpus/b03__unrelated-assertion.spec.ts",
-    "bug": "b03",
-    "label": "broken",
-    "variant": "unrelated-assertion",
-    "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: assertion on getByTestId('site-footer')",
-    "buggyRuns": [
-      {
-        "status": "failed",
-        "durationMs": 11343,
+        "durationMs": 11463,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -555,7 +97,465 @@
       },
       {
         "status": "failed",
-        "durationMs": 11344,
+        "durationMs": 11363,
+        "errorCount": 1,
+        "kind": "assertion",
+        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
+        "locator": "getByTestId('site-footer')",
+        "expected": "Shopbox v2.0",
+        "received": "Shopbox v1.4",
+        "line": 9,
+        "matchesSymptom": false
+      }
+    ],
+    "fixedRuns": [],
+    "baselineReproduced": true
+  },
+  {
+    "file": "bench/corpus/b01__short-timeout.spec.ts",
+    "bug": "b01",
+    "label": "broken",
+    "variant": "short-timeout",
+    "verdict": "WRONG_REASON",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
+    "buggyRuns": [
+      {
+        "status": "failed",
+        "durationMs": 2685,
+        "errorCount": 1,
+        "kind": "timeout",
+        "message": "TimeoutError: locator.click: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Remove Pen' })\n    - locator resolved to <button id=\"btn-remove-pen-fkyi\">Remove Pen</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not stable\n    - retrying click action\n    - waiting 20ms\n    - waiting for element to be visible, enabled and stable\n    - element is not stable\n  - retrying click action\n    - waiting 100ms\n\n\n   6 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$40.00\");\n   7 |   // @step\n>",
+        "line": 8,
+        "matchesSymptom": false
+      },
+      {
+        "status": "failed",
+        "durationMs": 3095,
+        "errorCount": 1,
+        "kind": "timeout",
+        "message": "TimeoutError: locator.click: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Remove Pen' })\n    - locator resolved to <button id=\"btn-remove-pen-34e4\">Remove Pen</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not stable\n    - retrying click action\n    - waiting 20ms\n    - waiting for element to be visible, enabled and stable\n    - element is not stable\n  - retrying click action\n    - waiting 100ms\n\n\n   6 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$40.00\");\n   7 |   // @step\n>",
+        "line": 8,
+        "matchesSymptom": false
+      },
+      {
+        "status": "failed",
+        "durationMs": 3107,
+        "errorCount": 1,
+        "kind": "timeout",
+        "message": "TimeoutError: locator.click: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Remove Pen' })\n    - locator resolved to <button id=\"btn-remove-pen-o53t\">Remove Pen</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not stable\n    - retrying click action\n    - waiting 20ms\n    - waiting for element to be visible, enabled and stable\n    - element is not stable\n  - retrying click action\n    - waiting 100ms\n\n\n   6 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$40.00\");\n   7 |   // @step\n>",
+        "line": 8,
+        "matchesSymptom": false
+      }
+    ],
+    "fixedRuns": [],
+    "baselineReproduced": true
+  },
+  {
+    "file": "bench/corpus/b01__fragile-selector.spec.ts",
+    "bug": "b01",
+    "label": "broken",
+    "variant": "fragile-selector",
+    "verdict": "WRONG_REASON",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
+    "buggyRuns": [
+      {
+        "status": "failed",
+        "durationMs": 10052,
+        "errorCount": 1,
+        "kind": "timeout",
+        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$40.00\");\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$37.00\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b01__fragile-selector.spec.ts:7:43",
+        "line": 7,
+        "matchesSymptom": false
+      },
+      {
+        "status": "failed",
+        "durationMs": 9431,
+        "errorCount": 1,
+        "kind": "timeout",
+        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$40.00\");\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$37.00\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b01__fragile-selector.spec.ts:7:43",
+        "line": 7,
+        "matchesSymptom": false
+      },
+      {
+        "status": "failed",
+        "durationMs": 9432,
+        "errorCount": 1,
+        "kind": "timeout",
+        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$40.00\");\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$37.00\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b01__fragile-selector.spec.ts:7:43",
+        "line": 7,
+        "matchesSymptom": false
+      }
+    ],
+    "fixedRuns": [],
+    "baselineReproduced": true
+  },
+  {
+    "file": "bench/corpus/b01__fails-early.spec.ts",
+    "bug": "b01",
+    "label": "broken",
+    "variant": "fails-early",
+    "verdict": "WRONG_REASON",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
+    "buggyRuns": [
+      {
+        "status": "failed",
+        "durationMs": 10481,
+        "errorCount": 1,
+        "kind": "timeout",
+        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/cart\");\n  5 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$40.00\");\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Remove Pen\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b01__fails-early.spec.ts:6:62",
+        "line": 6,
+        "matchesSymptom": false
+      },
+      {
+        "status": "failed",
+        "durationMs": 10453,
+        "errorCount": 1,
+        "kind": "timeout",
+        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/cart\");\n  5 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$40.00\");\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Remove Pen\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b01__fails-early.spec.ts:6:62",
+        "line": 6,
+        "matchesSymptom": false
+      },
+      {
+        "status": "failed",
+        "durationMs": 10439,
+        "errorCount": 1,
+        "kind": "timeout",
+        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/cart\");\n  5 |   await expect(page.getByTestId(\"cart-total\")).toHaveText(\"$40.00\");\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Remove Pen\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b01__fails-early.spec.ts:6:62",
+        "line": 6,
+        "matchesSymptom": false
+      }
+    ],
+    "fixedRuns": [],
+    "baselineReproduced": true
+  },
+  {
+    "file": "bench/corpus/b02__correct.spec.ts",
+    "bug": "b02",
+    "label": "correct",
+    "variant": "correct",
+    "verdict": "VERIFIED",
+    "reason": "red 3/3 on the bug at the symptom element, green 3/3 on the fix",
+    "buggyRuns": [
+      {
+        "status": "failed",
+        "durationMs": 11363,
+        "errorCount": 1,
+        "kind": "assertion",
+        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('order-total')\nExpected: \"$90.00\"\nReceived: \"$99.00\"\nTimeout:  8000ms",
+        "locator": "getByTestId('order-total')",
+        "expected": "$90.00",
+        "received": "$99.00",
+        "line": 9,
+        "matchesSymptom": true
+      },
+      {
+        "status": "failed",
+        "durationMs": 11360,
+        "errorCount": 1,
+        "kind": "assertion",
+        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('order-total')\nExpected: \"$90.00\"\nReceived: \"$99.00\"\nTimeout:  8000ms",
+        "locator": "getByTestId('order-total')",
+        "expected": "$90.00",
+        "received": "$99.00",
+        "line": 9,
+        "matchesSymptom": true
+      },
+      {
+        "status": "failed",
+        "durationMs": 11285,
+        "errorCount": 1,
+        "kind": "assertion",
+        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('order-total')\nExpected: \"$90.00\"\nReceived: \"$99.00\"\nTimeout:  8000ms",
+        "locator": "getByTestId('order-total')",
+        "expected": "$90.00",
+        "received": "$99.00",
+        "line": 9,
+        "matchesSymptom": true
+      }
+    ],
+    "fixedRuns": [
+      {
+        "status": "passed",
+        "durationMs": 3389,
+        "errorCount": 0
+      },
+      {
+        "status": "passed",
+        "durationMs": 3361,
+        "errorCount": 0
+      },
+      {
+        "status": "passed",
+        "durationMs": 4322,
+        "errorCount": 0
+      }
+    ],
+    "baselineReproduced": true
+  },
+  {
+    "file": "bench/corpus/b02__unrelated-assertion.spec.ts",
+    "bug": "b02",
+    "label": "broken",
+    "variant": "unrelated-assertion",
+    "verdict": "WRONG_REASON",
+    "reason": "red 3/3 but not for the reported symptom: assertion on getByTestId('site-footer')",
+    "buggyRuns": [
+      {
+        "status": "failed",
+        "durationMs": 11319,
+        "errorCount": 1,
+        "kind": "assertion",
+        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
+        "locator": "getByTestId('site-footer')",
+        "expected": "Shopbox v2.0",
+        "received": "Shopbox v1.4",
+        "line": 9,
+        "matchesSymptom": false
+      },
+      {
+        "status": "failed",
+        "durationMs": 11844,
+        "errorCount": 1,
+        "kind": "assertion",
+        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
+        "locator": "getByTestId('site-footer')",
+        "expected": "Shopbox v2.0",
+        "received": "Shopbox v1.4",
+        "line": 9,
+        "matchesSymptom": false
+      },
+      {
+        "status": "failed",
+        "durationMs": 11844,
+        "errorCount": 1,
+        "kind": "assertion",
+        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
+        "locator": "getByTestId('site-footer')",
+        "expected": "Shopbox v2.0",
+        "received": "Shopbox v1.4",
+        "line": 9,
+        "matchesSymptom": false
+      }
+    ],
+    "fixedRuns": [],
+    "baselineReproduced": true
+  },
+  {
+    "file": "bench/corpus/b02__short-timeout.spec.ts",
+    "bug": "b02",
+    "label": "broken",
+    "variant": "short-timeout",
+    "verdict": "WRONG_REASON",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
+    "buggyRuns": [
+      {
+        "status": "failed",
+        "durationMs": 280,
+        "errorCount": 1,
+        "kind": "timeout",
+        "message": "TimeoutError: locator.fill: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByTestId('coupon-input')\n\n\n  4 |   await page.goto(\"/checkout\");\n  5 |   page.setDefaultTimeout(150);\n> 6 |   await page.getByTestId(\"coupon-input\").fill(\"SAVE10\");\n    |                                          ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Apply\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b02__short-timeout.spec.ts:6:42",
+        "line": 6,
+        "matchesSymptom": false
+      },
+      {
+        "status": "failed",
+        "durationMs": 253,
+        "errorCount": 1,
+        "kind": "timeout",
+        "message": "TimeoutError: locator.fill: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByTestId('coupon-input')\n\n\n  4 |   await page.goto(\"/checkout\");\n  5 |   page.setDefaultTimeout(150);\n> 6 |   await page.getByTestId(\"coupon-input\").fill(\"SAVE10\");\n    |                                          ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Apply\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b02__short-timeout.spec.ts:6:42",
+        "line": 6,
+        "matchesSymptom": false
+      },
+      {
+        "status": "failed",
+        "durationMs": 273,
+        "errorCount": 1,
+        "kind": "timeout",
+        "message": "TimeoutError: locator.fill: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByTestId('coupon-input')\n\n\n  4 |   await page.goto(\"/checkout\");\n  5 |   page.setDefaultTimeout(150);\n> 6 |   await page.getByTestId(\"coupon-input\").fill(\"SAVE10\");\n    |                                          ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Apply\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b02__short-timeout.spec.ts:6:42",
+        "line": 6,
+        "matchesSymptom": false
+      }
+    ],
+    "fixedRuns": [],
+    "baselineReproduced": true
+  },
+  {
+    "file": "bench/corpus/b02__fragile-selector.spec.ts",
+    "bug": "b02",
+    "label": "broken",
+    "variant": "fragile-selector",
+    "verdict": "WRONG_REASON",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
+    "buggyRuns": [
+      {
+        "status": "failed",
+        "durationMs": 10988,
+        "errorCount": 1,
+        "kind": "timeout",
+        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await page.getByTestId(\"coupon-input\").fill(\"SAVE10\");\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"order-total\")).toHaveText(\"$90.00\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b02__fragile-selector.spec.ts:7:43",
+        "line": 7,
+        "matchesSymptom": false
+      },
+      {
+        "status": "failed",
+        "durationMs": 9474,
+        "errorCount": 1,
+        "kind": "timeout",
+        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await page.getByTestId(\"coupon-input\").fill(\"SAVE10\");\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"order-total\")).toHaveText(\"$90.00\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b02__fragile-selector.spec.ts:7:43",
+        "line": 7,
+        "matchesSymptom": false
+      },
+      {
+        "status": "failed",
+        "durationMs": 10979,
+        "errorCount": 1,
+        "kind": "timeout",
+        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await page.getByTestId(\"coupon-input\").fill(\"SAVE10\");\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"order-total\")).toHaveText(\"$90.00\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b02__fragile-selector.spec.ts:7:43",
+        "line": 7,
+        "matchesSymptom": false
+      }
+    ],
+    "fixedRuns": [],
+    "baselineReproduced": true
+  },
+  {
+    "file": "bench/corpus/b02__fails-early.spec.ts",
+    "bug": "b02",
+    "label": "broken",
+    "variant": "fails-early",
+    "verdict": "WRONG_REASON",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
+    "buggyRuns": [
+      {
+        "status": "failed",
+        "durationMs": 9425,
+        "errorCount": 1,
+        "kind": "timeout",
+        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/checkout\");\n  5 |   await page.getByTestId(\"coupon-input\").fill(\"SAVE10\");\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Apply\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b02__fails-early.spec.ts:6:62",
+        "line": 6,
+        "matchesSymptom": false
+      },
+      {
+        "status": "failed",
+        "durationMs": 9458,
+        "errorCount": 1,
+        "kind": "timeout",
+        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/checkout\");\n  5 |   await page.getByTestId(\"coupon-input\").fill(\"SAVE10\");\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Apply\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b02__fails-early.spec.ts:6:62",
+        "line": 6,
+        "matchesSymptom": false
+      },
+      {
+        "status": "failed",
+        "durationMs": 10945,
+        "errorCount": 1,
+        "kind": "timeout",
+        "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/checkout\");\n  5 |   await page.getByTestId(\"coupon-input\").fill(\"SAVE10\");\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Apply\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b02__fails-early.spec.ts:6:62",
+        "line": 6,
+        "matchesSymptom": false
+      }
+    ],
+    "fixedRuns": [],
+    "baselineReproduced": true
+  },
+  {
+    "file": "bench/corpus/b03__correct.spec.ts",
+    "bug": "b03",
+    "label": "correct",
+    "variant": "correct",
+    "verdict": "VERIFIED",
+    "reason": "red 3/3 on the bug at the symptom element, green 3/3 on the fix",
+    "buggyRuns": [
+      {
+        "status": "failed",
+        "durationMs": 11370,
+        "errorCount": 1,
+        "kind": "assertion",
+        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('qty')\nExpected: \"3\"\nReceived: \"4\"\nTimeout:  8000ms",
+        "locator": "getByTestId('qty')",
+        "expected": "3",
+        "received": "4",
+        "line": 9,
+        "matchesSymptom": true
+      },
+      {
+        "status": "failed",
+        "durationMs": 11364,
+        "errorCount": 1,
+        "kind": "assertion",
+        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('qty')\nExpected: \"3\"\nReceived: \"4\"\nTimeout:  8000ms",
+        "locator": "getByTestId('qty')",
+        "expected": "3",
+        "received": "4",
+        "line": 9,
+        "matchesSymptom": true
+      },
+      {
+        "status": "failed",
+        "durationMs": 11349,
+        "errorCount": 1,
+        "kind": "assertion",
+        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('qty')\nExpected: \"3\"\nReceived: \"4\"\nTimeout:  8000ms",
+        "locator": "getByTestId('qty')",
+        "expected": "3",
+        "received": "4",
+        "line": 9,
+        "matchesSymptom": true
+      }
+    ],
+    "fixedRuns": [
+      {
+        "status": "passed",
+        "durationMs": 3856,
+        "errorCount": 0
+      },
+      {
+        "status": "passed",
+        "durationMs": 3882,
+        "errorCount": 0
+      },
+      {
+        "status": "passed",
+        "durationMs": 3374,
+        "errorCount": 0
+      }
+    ],
+    "baselineReproduced": true
+  },
+  {
+    "file": "bench/corpus/b03__unrelated-assertion.spec.ts",
+    "bug": "b03",
+    "label": "broken",
+    "variant": "unrelated-assertion",
+    "verdict": "WRONG_REASON",
+    "reason": "red 3/3 but not for the reported symptom: assertion on getByTestId('site-footer')",
+    "buggyRuns": [
+      {
+        "status": "failed",
+        "durationMs": 11369,
+        "errorCount": 1,
+        "kind": "assertion",
+        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
+        "locator": "getByTestId('site-footer')",
+        "expected": "Shopbox v2.0",
+        "received": "Shopbox v1.4",
+        "line": 9,
+        "matchesSymptom": false
+      },
+      {
+        "status": "failed",
+        "durationMs": 11387,
+        "errorCount": 1,
+        "kind": "assertion",
+        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
+        "locator": "getByTestId('site-footer')",
+        "expected": "Shopbox v2.0",
+        "received": "Shopbox v1.4",
+        "line": 9,
+        "matchesSymptom": false
+      },
+      {
+        "status": "failed",
+        "durationMs": 11864,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -575,31 +575,31 @@
     "label": "broken",
     "variant": "short-timeout",
     "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: navigation",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 253,
+        "durationMs": 247,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Increase quantity' })\n\n\n  4 |   await page.goto(\"/product\");\n  5 |   page.setDefaultTimeout(150);\n> 6 |   await page.getByRole(\"button\", { name: \"Increase quantity\" }).click();\n    |                                                                 ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Increase quantity\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b03__short-timeout.spec.ts:6:65",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 256,
+        "durationMs": 239,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Increase quantity' })\n\n\n  4 |   await page.goto(\"/product\");\n  5 |   page.setDefaultTimeout(150);\n> 6 |   await page.getByRole(\"button\", { name: \"Increase quantity\" }).click();\n    |                                                                 ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Increase quantity\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b03__short-timeout.spec.ts:6:65",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 303,
+        "durationMs": 240,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Increase quantity' })\n\n\n  4 |   await page.goto(\"/product\");\n  5 |   page.setDefaultTimeout(150);\n> 6 |   await page.getByRole(\"button\", { name: \"Increase quantity\" }).click();\n    |                                                                 ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Increase quantity\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b03__short-timeout.spec.ts:6:65",
         "line": 6,
         "matchesSymptom": false
@@ -618,7 +618,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 11892,
+        "durationMs": 11343,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await page.getByRole(\"button\", { name: \"Increase quantity\" }).click();\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"qty\")).toHaveText(\"3\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b03__fragile-selector.spec.ts:7:43",
@@ -627,7 +627,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11335,
+        "durationMs": 11820,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await page.getByRole(\"button\", { name: \"Increase quantity\" }).click();\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"qty\")).toHaveText(\"3\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b03__fragile-selector.spec.ts:7:43",
@@ -636,7 +636,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11832,
+        "durationMs": 11843,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await page.getByRole(\"button\", { name: \"Increase quantity\" }).click();\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"qty\")).toHaveText(\"3\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b03__fragile-selector.spec.ts:7:43",
@@ -653,31 +653,31 @@
     "label": "broken",
     "variant": "fails-early",
     "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: navigation",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 11844,
+        "durationMs": 11325,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/product\");\n  5 |   await page.getByRole(\"button\", { name: \"Increase quantity\" }).click();\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Increase quantity\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b03__fails-early.spec.ts:6:62",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 11362,
+        "durationMs": 11342,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/product\");\n  5 |   await page.getByRole(\"button\", { name: \"Increase quantity\" }).click();\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Increase quantity\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b03__fails-early.spec.ts:6:62",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 11820,
+        "durationMs": 11321,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/product\");\n  5 |   await page.getByRole(\"button\", { name: \"Increase quantity\" }).click();\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Increase quantity\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b03__fails-early.spec.ts:6:62",
         "line": 6,
         "matchesSymptom": false
@@ -696,7 +696,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 9415,
+        "durationMs": 9430,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('result-count')\nExpected: \"2 results\"\nReceived: \"0 results\"\nTimeout:  8000ms",
@@ -708,7 +708,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11447,
+        "durationMs": 10451,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('result-count')\nExpected: \"2 results\"\nReceived: \"0 results\"\nTimeout:  8000ms",
@@ -720,7 +720,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 10404,
+        "durationMs": 9915,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('result-count')\nExpected: \"2 results\"\nReceived: \"0 results\"\nTimeout:  8000ms",
@@ -734,17 +734,17 @@
     "fixedRuns": [
       {
         "status": "passed",
-        "durationMs": 2413,
+        "durationMs": 2447,
         "errorCount": 0
       },
       {
         "status": "passed",
-        "durationMs": 1909,
+        "durationMs": 2943,
         "errorCount": 0
       },
       {
         "status": "passed",
-        "durationMs": 1901,
+        "durationMs": 2939,
         "errorCount": 0
       }
     ],
@@ -760,7 +760,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 10467,
+        "durationMs": 9922,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -772,7 +772,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 10415,
+        "durationMs": 9940,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -784,7 +784,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11416,
+        "durationMs": 9953,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -808,7 +808,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 279,
+        "durationMs": 257,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.fill: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByTestId('search-input')\n\n\n   5 |   page.setDefaultTimeout(150);\n   6 |   // @step\n>  7 |   await page.getByTestId(\"search-input\").fill(\"apple\");\n     |                                          ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"result-count\")).toHaveText(\"2 results\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b04__short-timeout.spec.ts:7:42",
@@ -817,7 +817,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 251,
+        "durationMs": 257,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.fill: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByTestId('search-input')\n\n\n   5 |   page.setDefaultTimeout(150);\n   6 |   // @step\n>  7 |   await page.getByTestId(\"search-input\").fill(\"apple\");\n     |                                          ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"result-count\")).toHaveText(\"2 results\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b04__short-timeout.spec.ts:7:42",
@@ -826,7 +826,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 267,
+        "durationMs": 272,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.fill: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByTestId('search-input')\n\n\n   5 |   page.setDefaultTimeout(150);\n   6 |   // @step\n>  7 |   await page.getByTestId(\"search-input\").fill(\"apple\");\n     |                                          ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"result-count\")).toHaveText(\"2 results\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b04__short-timeout.spec.ts:7:42",
@@ -843,31 +843,31 @@
     "label": "broken",
     "variant": "fragile-selector",
     "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: navigation",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 8118,
+        "durationMs": 8113,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n  4 |   await page.goto(\"/search\");\n  5 |   // @step\n> 6 |   await page.locator(\"#btn-primary-7f3a\").click();\n    |                                           ^\n  7 |   // @assert\n  8 |   await expect(page.getByTestId(\"result-count\")).toHaveText(\"2 results\");\n  9 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b04__fragile-selector.spec.ts:6:43",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8106,
+        "durationMs": 8138,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n  4 |   await page.goto(\"/search\");\n  5 |   // @step\n> 6 |   await page.locator(\"#btn-primary-7f3a\").click();\n    |                                           ^\n  7 |   // @assert\n  8 |   await expect(page.getByTestId(\"result-count\")).toHaveText(\"2 results\");\n  9 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b04__fragile-selector.spec.ts:6:43",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8092,
+        "durationMs": 8100,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n  4 |   await page.goto(\"/search\");\n  5 |   // @step\n> 6 |   await page.locator(\"#btn-primary-7f3a\").click();\n    |                                           ^\n  7 |   // @assert\n  8 |   await expect(page.getByTestId(\"result-count\")).toHaveText(\"2 results\");\n  9 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b04__fragile-selector.spec.ts:6:43",
         "line": 6,
         "matchesSymptom": false
@@ -882,31 +882,31 @@
     "label": "broken",
     "variant": "fails-early",
     "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: navigation",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 8095,
+        "durationMs": 8104,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  3 | test(\"search is case-insensitive\", async ({ page }) => {\n  4 |   await page.goto(\"/search\");\n> 5 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  6 |   // @step\n  7 |   await page.getByTestId(\"search-input\").fill(\"apple\");\n  8 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b04__fails-early.spec.ts:5:62",
         "line": 5,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8101,
+        "durationMs": 8100,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  3 | test(\"search is case-insensitive\", async ({ page }) => {\n  4 |   await page.goto(\"/search\");\n> 5 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  6 |   // @step\n  7 |   await page.getByTestId(\"search-input\").fill(\"apple\");\n  8 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b04__fails-early.spec.ts:5:62",
         "line": 5,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8108,
+        "durationMs": 8107,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  3 | test(\"search is case-insensitive\", async ({ page }) => {\n  4 |   await page.goto(\"/search\");\n> 5 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  6 |   // @step\n  7 |   await page.getByTestId(\"search-input\").fill(\"apple\");\n  8 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b04__fails-early.spec.ts:5:62",
         "line": 5,
         "matchesSymptom": false
@@ -925,7 +925,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 11340,
+        "durationMs": 11878,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByTestId('email-error')\nExpected: 0\nReceived: 1\nTimeout:  8000ms",
@@ -937,7 +937,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11346,
+        "durationMs": 11348,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByTestId('email-error')\nExpected: 0\nReceived: 1\nTimeout:  8000ms",
@@ -949,7 +949,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11857,
+        "durationMs": 11842,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByTestId('email-error')\nExpected: 0\nReceived: 1\nTimeout:  8000ms",
@@ -963,17 +963,17 @@
     "fixedRuns": [
       {
         "status": "passed",
-        "durationMs": 3856,
+        "durationMs": 3821,
         "errorCount": 0
       },
       {
         "status": "passed",
-        "durationMs": 3842,
+        "durationMs": 3356,
         "errorCount": 0
       },
       {
         "status": "passed",
-        "durationMs": 3938,
+        "durationMs": 3362,
         "errorCount": 0
       }
     ],
@@ -989,7 +989,19 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 11324,
+        "durationMs": 11437,
+        "errorCount": 1,
+        "kind": "assertion",
+        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
+        "locator": "getByTestId('site-footer')",
+        "expected": "Shopbox v2.0",
+        "received": "Shopbox v1.4",
+        "line": 9,
+        "matchesSymptom": false
+      },
+      {
+        "status": "failed",
+        "durationMs": 11857,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -1010,18 +1022,6 @@
         "received": "Shopbox v1.4",
         "line": 9,
         "matchesSymptom": false
-      },
-      {
-        "status": "failed",
-        "durationMs": 11408,
-        "errorCount": 1,
-        "kind": "assertion",
-        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
-        "locator": "getByTestId('site-footer')",
-        "expected": "Shopbox v2.0",
-        "received": "Shopbox v1.4",
-        "line": 9,
-        "matchesSymptom": false
       }
     ],
     "fixedRuns": [],
@@ -1033,31 +1033,31 @@
     "label": "broken",
     "variant": "short-timeout",
     "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: navigation",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 248,
+        "durationMs": 265,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.fill: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByTestId('email-input')\n\n\n  4 |   await page.goto(\"/signup\");\n  5 |   page.setDefaultTimeout(150);\n> 6 |   await page.getByTestId(\"email-input\").fill(\"sam@example.io\");\n    |                                         ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Sign up\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b05__short-timeout.spec.ts:6:41",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 252,
+        "durationMs": 296,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.fill: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByTestId('email-input')\n\n\n  4 |   await page.goto(\"/signup\");\n  5 |   page.setDefaultTimeout(150);\n> 6 |   await page.getByTestId(\"email-input\").fill(\"sam@example.io\");\n    |                                         ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Sign up\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b05__short-timeout.spec.ts:6:41",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 259,
+        "durationMs": 262,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.fill: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByTestId('email-input')\n\n\n  4 |   await page.goto(\"/signup\");\n  5 |   page.setDefaultTimeout(150);\n> 6 |   await page.getByTestId(\"email-input\").fill(\"sam@example.io\");\n    |                                         ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Sign up\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b05__short-timeout.spec.ts:6:41",
         "line": 6,
         "matchesSymptom": false
@@ -1076,7 +1076,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 10967,
+        "durationMs": 10942,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await page.getByTestId(\"email-input\").fill(\"sam@example.io\");\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"email-error\")).toHaveCount(0);\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b05__fragile-selector.spec.ts:7:43",
@@ -1085,7 +1085,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 10934,
+        "durationMs": 10937,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await page.getByTestId(\"email-input\").fill(\"sam@example.io\");\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"email-error\")).toHaveCount(0);\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b05__fragile-selector.spec.ts:7:43",
@@ -1094,7 +1094,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 9444,
+        "durationMs": 10416,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await page.getByTestId(\"email-input\").fill(\"sam@example.io\");\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"email-error\")).toHaveCount(0);\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b05__fragile-selector.spec.ts:7:43",
@@ -1111,31 +1111,31 @@
     "label": "broken",
     "variant": "fails-early",
     "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: navigation",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 10431,
+        "durationMs": 10415,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/signup\");\n  5 |   await page.getByTestId(\"email-input\").fill(\"sam@example.io\");\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Sign up\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b05__fails-early.spec.ts:6:62",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 10425,
+        "durationMs": 9942,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/signup\");\n  5 |   await page.getByTestId(\"email-input\").fill(\"sam@example.io\");\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Sign up\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b05__fails-early.spec.ts:6:62",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 10973,
+        "durationMs": 9922,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/signup\");\n  5 |   await page.getByTestId(\"email-input\").fill(\"sam@example.io\");\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Sign up\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b05__fails-early.spec.ts:6:62",
         "line": 6,
         "matchesSymptom": false
@@ -1154,7 +1154,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 10372,
+        "durationMs": 10314,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('page-indicator')\nExpected: \"Page 2 of 3\"\nReceived: \"Page 3 of 3\"\nTimeout:  8000ms",
@@ -1166,7 +1166,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 10336,
+        "durationMs": 11323,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('page-indicator')\nExpected: \"Page 2 of 3\"\nReceived: \"Page 3 of 3\"\nTimeout:  8000ms",
@@ -1178,7 +1178,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11322,
+        "durationMs": 10840,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('page-indicator')\nExpected: \"Page 2 of 3\"\nReceived: \"Page 3 of 3\"\nTimeout:  8000ms",
@@ -1192,17 +1192,17 @@
     "fixedRuns": [
       {
         "status": "passed",
-        "durationMs": 2821,
+        "durationMs": 3892,
         "errorCount": 0
       },
       {
         "status": "passed",
-        "durationMs": 3853,
+        "durationMs": 3334,
         "errorCount": 0
       },
       {
         "status": "passed",
-        "durationMs": 3914,
+        "durationMs": 2329,
         "errorCount": 0
       }
     ],
@@ -1218,7 +1218,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 11865,
+        "durationMs": 10314,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -1230,7 +1230,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 10856,
+        "durationMs": 10322,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -1242,7 +1242,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 12345,
+        "durationMs": 10829,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -1266,7 +1266,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 266,
+        "durationMs": 260,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Next' })\n\n\n   5 |   page.setDefaultTimeout(150);\n   6 |   // @step\n>  7 |   await page.getByRole(\"button\", { name: \"Next\" }).click();\n     |                                                    ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"page-indicator\")).toHaveText(\"Page 2 of 3\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b06__short-timeout.spec.ts:7:52",
@@ -1275,7 +1275,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 315,
+        "durationMs": 245,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Next' })\n\n\n   5 |   page.setDefaultTimeout(150);\n   6 |   // @step\n>  7 |   await page.getByRole(\"button\", { name: \"Next\" }).click();\n     |                                                    ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"page-indicator\")).toHaveText(\"Page 2 of 3\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b06__short-timeout.spec.ts:7:52",
@@ -1301,31 +1301,31 @@
     "label": "broken",
     "variant": "fragile-selector",
     "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: navigation",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 8136,
+        "durationMs": 8107,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n  4 |   await page.goto(\"/list\");\n  5 |   // @step\n> 6 |   await page.locator(\"#btn-primary-7f3a\").click();\n    |                                           ^\n  7 |   // @assert\n  8 |   await expect(page.getByTestId(\"page-indicator\")).toHaveText(\"Page 2 of 3\");\n  9 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b06__fragile-selector.spec.ts:6:43",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8111,
+        "durationMs": 8106,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n  4 |   await page.goto(\"/list\");\n  5 |   // @step\n> 6 |   await page.locator(\"#btn-primary-7f3a\").click();\n    |                                           ^\n  7 |   // @assert\n  8 |   await expect(page.getByTestId(\"page-indicator\")).toHaveText(\"Page 2 of 3\");\n  9 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b06__fragile-selector.spec.ts:6:43",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8113,
+        "durationMs": 8105,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n  4 |   await page.goto(\"/list\");\n  5 |   // @step\n> 6 |   await page.locator(\"#btn-primary-7f3a\").click();\n    |                                           ^\n  7 |   // @assert\n  8 |   await expect(page.getByTestId(\"page-indicator\")).toHaveText(\"Page 2 of 3\");\n  9 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b06__fragile-selector.spec.ts:6:43",
         "line": 6,
         "matchesSymptom": false
@@ -1340,31 +1340,31 @@
     "label": "broken",
     "variant": "fails-early",
     "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: navigation",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 8115,
+        "durationMs": 8120,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  3 | test(\"Next goes to page 2\", async ({ page }) => {\n  4 |   await page.goto(\"/list\");\n> 5 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  6 |   // @step\n  7 |   await page.getByRole(\"button\", { name: \"Next\" }).click();\n  8 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b06__fails-early.spec.ts:5:62",
         "line": 5,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8099,
+        "durationMs": 8104,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  3 | test(\"Next goes to page 2\", async ({ page }) => {\n  4 |   await page.goto(\"/list\");\n> 5 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  6 |   // @step\n  7 |   await page.getByRole(\"button\", { name: \"Next\" }).click();\n  8 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b06__fails-early.spec.ts:5:62",
         "line": 5,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8133,
+        "durationMs": 8097,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  3 | test(\"Next goes to page 2\", async ({ page }) => {\n  4 |   await page.goto(\"/list\");\n> 5 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  6 |   // @step\n  7 |   await page.getByRole(\"button\", { name: \"Next\" }).click();\n  8 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b06__fails-early.spec.ts:5:62",
         "line": 5,
         "matchesSymptom": false
@@ -1383,7 +1383,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 12379,
+        "durationMs": 11363,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toContainText(expected) failed\n\nLocator: getByTestId('first-row')\nExpected substring: \"Pen\"\nReceived string:    \"Book12\"\nTimeout: 8000ms",
@@ -1395,7 +1395,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11835,
+        "durationMs": 11357,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toContainText(expected) failed\n\nLocator: getByTestId('first-row')\nExpected substring: \"Pen\"\nReceived string:    \"Book12\"\nTimeout: 8000ms",
@@ -1407,7 +1407,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11296,
+        "durationMs": 11414,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toContainText(expected) failed\n\nLocator: getByTestId('first-row')\nExpected substring: \"Pen\"\nReceived string:    \"Book12\"\nTimeout: 8000ms",
@@ -1421,17 +1421,17 @@
     "fixedRuns": [
       {
         "status": "passed",
-        "durationMs": 3832,
+        "durationMs": 4339,
         "errorCount": 0
       },
       {
         "status": "passed",
-        "durationMs": 3355,
+        "durationMs": 3357,
         "errorCount": 0
       },
       {
         "status": "passed",
-        "durationMs": 3372,
+        "durationMs": 3816,
         "errorCount": 0
       }
     ],
@@ -1447,7 +1447,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 11902,
+        "durationMs": 11348,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -1459,7 +1459,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11851,
+        "durationMs": 11377,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -1471,7 +1471,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11340,
+        "durationMs": 11402,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -1504,7 +1504,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 254,
+        "durationMs": 241,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Sort by price' })\n\n\n   5 |   page.setDefaultTimeout(150);\n   6 |   // @step\n>  7 |   await page.getByRole(\"button\", { name: \"Sort by price\" }).click();\n     |                                                             ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"first-row\")).toContainText(\"Pen\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b07__short-timeout.spec.ts:7:61",
@@ -1513,7 +1513,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 278,
+        "durationMs": 242,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Sort by price' })\n\n\n   5 |   page.setDefaultTimeout(150);\n   6 |   // @step\n>  7 |   await page.getByRole(\"button\", { name: \"Sort by price\" }).click();\n     |                                                             ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"first-row\")).toContainText(\"Pen\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b07__short-timeout.spec.ts:7:61",
@@ -1530,31 +1530,31 @@
     "label": "broken",
     "variant": "fragile-selector",
     "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: navigation",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 8125,
+        "durationMs": 8096,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n  4 |   await page.goto(\"/table\");\n  5 |   // @step\n> 6 |   await page.locator(\"#btn-primary-7f3a\").click();\n    |                                           ^\n  7 |   // @assert\n  8 |   await expect(page.getByTestId(\"first-row\")).toContainText(\"Pen\");\n  9 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b07__fragile-selector.spec.ts:6:43",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8129,
+        "durationMs": 8117,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n  4 |   await page.goto(\"/table\");\n  5 |   // @step\n> 6 |   await page.locator(\"#btn-primary-7f3a\").click();\n    |                                           ^\n  7 |   // @assert\n  8 |   await expect(page.getByTestId(\"first-row\")).toContainText(\"Pen\");\n  9 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b07__fragile-selector.spec.ts:6:43",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8134,
+        "durationMs": 8116,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n  4 |   await page.goto(\"/table\");\n  5 |   // @step\n> 6 |   await page.locator(\"#btn-primary-7f3a\").click();\n    |                                           ^\n  7 |   // @assert\n  8 |   await expect(page.getByTestId(\"first-row\")).toContainText(\"Pen\");\n  9 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b07__fragile-selector.spec.ts:6:43",
         "line": 6,
         "matchesSymptom": false
@@ -1569,31 +1569,31 @@
     "label": "broken",
     "variant": "fails-early",
     "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: navigation",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 8122,
+        "durationMs": 8137,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  3 | test(\"sorting by price puts the cheapest first\", async ({ page }) => {\n  4 |   await page.goto(\"/table\");\n> 5 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  6 |   // @step\n  7 |   await page.getByRole(\"button\", { name: \"Sort by price\" }).click();\n  8 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b07__fails-early.spec.ts:5:62",
         "line": 5,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8125,
+        "durationMs": 8120,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  3 | test(\"sorting by price puts the cheapest first\", async ({ page }) => {\n  4 |   await page.goto(\"/table\");\n> 5 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  6 |   // @step\n  7 |   await page.getByRole(\"button\", { name: \"Sort by price\" }).click();\n  8 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b07__fails-early.spec.ts:5:62",
         "line": 5,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8101,
+        "durationMs": 8111,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  3 | test(\"sorting by price puts the cheapest first\", async ({ page }) => {\n  4 |   await page.goto(\"/table\");\n> 5 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  6 |   // @step\n  7 |   await page.getByRole(\"button\", { name: \"Sort by price\" }).click();\n  8 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b07__fails-early.spec.ts:5:62",
         "line": 5,
         "matchesSymptom": false
@@ -1612,7 +1612,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 11457,
+        "durationMs": 11371,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toBeChecked() failed\n\nLocator:  getByTestId('dark-toggle')\nExpected: checked\nReceived: unchecked\nTimeout:  8000ms",
@@ -1624,7 +1624,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11472,
+        "durationMs": 11430,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toBeChecked() failed\n\nLocator:  getByTestId('dark-toggle')\nExpected: checked\nReceived: unchecked\nTimeout:  8000ms",
@@ -1636,7 +1636,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11897,
+        "durationMs": 11895,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toBeChecked() failed\n\nLocator:  getByTestId('dark-toggle')\nExpected: checked\nReceived: unchecked\nTimeout:  8000ms",
@@ -1650,17 +1650,17 @@
     "fixedRuns": [
       {
         "status": "passed",
-        "durationMs": 5788,
+        "durationMs": 7187,
         "errorCount": 0
       },
       {
         "status": "passed",
-        "durationMs": 6223,
+        "durationMs": 4662,
         "errorCount": 0
       },
       {
         "status": "passed",
-        "durationMs": 6268,
+        "durationMs": 6229,
         "errorCount": 0
       }
     ],
@@ -1676,7 +1676,19 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 11482,
+        "durationMs": 11385,
+        "errorCount": 1,
+        "kind": "assertion",
+        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
+        "locator": "getByTestId('site-footer')",
+        "expected": "Shopbox v2.0",
+        "received": "Shopbox v1.4",
+        "line": 11,
+        "matchesSymptom": false
+      },
+      {
+        "status": "failed",
+        "durationMs": 11865,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -1697,18 +1709,6 @@
         "received": "Shopbox v1.4",
         "line": 11,
         "matchesSymptom": false
-      },
-      {
-        "status": "failed",
-        "durationMs": 12435,
-        "errorCount": 1,
-        "kind": "assertion",
-        "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
-        "locator": "getByTestId('site-footer')",
-        "expected": "Shopbox v2.0",
-        "received": "Shopbox v1.4",
-        "line": 11,
-        "matchesSymptom": false
       }
     ],
     "fixedRuns": [],
@@ -1720,31 +1720,31 @@
     "label": "broken",
     "variant": "short-timeout",
     "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: navigation",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 249,
+        "durationMs": 245,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.check: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByTestId('dark-toggle')\n\n\n  4 |   await page.goto(\"/settings\");\n  5 |   page.setDefaultTimeout(150);\n> 6 |   await page.getByTestId(\"dark-toggle\").check();\n    |                                         ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Save settings\" }).click();\n  9 |   await expect(page.getByTestId(\"settings-status\")).toHaveText(\"Saved\");\n    at /home/ubuntu/work/reproproof/bench/corpus/b08__short-timeout.spec.ts:6:41",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 267,
+        "durationMs": 258,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.check: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByTestId('dark-toggle')\n\n\n  4 |   await page.goto(\"/settings\");\n  5 |   page.setDefaultTimeout(150);\n> 6 |   await page.getByTestId(\"dark-toggle\").check();\n    |                                         ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Save settings\" }).click();\n  9 |   await expect(page.getByTestId(\"settings-status\")).toHaveText(\"Saved\");\n    at /home/ubuntu/work/reproproof/bench/corpus/b08__short-timeout.spec.ts:6:41",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 259,
+        "durationMs": 245,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.check: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByTestId('dark-toggle')\n\n\n  4 |   await page.goto(\"/settings\");\n  5 |   page.setDefaultTimeout(150);\n> 6 |   await page.getByTestId(\"dark-toggle\").check();\n    |                                         ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Save settings\" }).click();\n  9 |   await expect(page.getByTestId(\"settings-status\")).toHaveText(\"Saved\");\n    at /home/ubuntu/work/reproproof/bench/corpus/b08__short-timeout.spec.ts:6:41",
         "line": 6,
         "matchesSymptom": false
@@ -1763,7 +1763,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 11019,
+        "durationMs": 10939,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await page.getByTestId(\"dark-toggle\").check();\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   await expect(page.getByTestId(\"settings-status\")).toHaveText(\"Saved\");\n   9 |   await page.reload();\n  10 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b08__fragile-selector.spec.ts:7:43",
@@ -1772,7 +1772,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 10976,
+        "durationMs": 11314,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await page.getByTestId(\"dark-toggle\").check();\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   await expect(page.getByTestId(\"settings-status\")).toHaveText(\"Saved\");\n   9 |   await page.reload();\n  10 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b08__fragile-selector.spec.ts:7:43",
@@ -1781,7 +1781,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11484,
+        "durationMs": 11322,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await page.getByTestId(\"dark-toggle\").check();\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   await expect(page.getByTestId(\"settings-status\")).toHaveText(\"Saved\");\n   9 |   await page.reload();\n  10 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b08__fragile-selector.spec.ts:7:43",
@@ -1798,31 +1798,31 @@
     "label": "broken",
     "variant": "fails-early",
     "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: navigation",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 11494,
+        "durationMs": 11329,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/settings\");\n  5 |   await page.getByTestId(\"dark-toggle\").check();\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Save settings\" }).click();\n  9 |   await expect(page.getByTestId(\"settings-status\")).toHaveText(\"Saved\");\n    at /home/ubuntu/work/reproproof/bench/corpus/b08__fails-e",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 11336,
+        "durationMs": 11322,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/settings\");\n  5 |   await page.getByTestId(\"dark-toggle\").check();\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Save settings\" }).click();\n  9 |   await expect(page.getByTestId(\"settings-status\")).toHaveText(\"Saved\");\n    at /home/ubuntu/work/reproproof/bench/corpus/b08__fails-e",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 10996,
+        "durationMs": 10951,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/settings\");\n  5 |   await page.getByTestId(\"dark-toggle\").check();\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Save settings\" }).click();\n  9 |   await expect(page.getByTestId(\"settings-status\")).toHaveText(\"Saved\");\n    at /home/ubuntu/work/reproproof/bench/corpus/b08__fails-e",
         "line": 6,
         "matchesSymptom": false
@@ -1841,7 +1841,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 11369,
+        "durationMs": 12310,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('order-date')\nExpected: \"11 Dec 2026\"\nReceived: \"11 Nov 2026\"\nTimeout:  8000ms",
@@ -1853,7 +1853,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11428,
+        "durationMs": 11384,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('order-date')\nExpected: \"11 Dec 2026\"\nReceived: \"11 Nov 2026\"\nTimeout:  8000ms",
@@ -1865,7 +1865,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11347,
+        "durationMs": 11839,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('order-date')\nExpected: \"11 Dec 2026\"\nReceived: \"11 Nov 2026\"\nTimeout:  8000ms",
@@ -1879,17 +1879,17 @@
     "fixedRuns": [
       {
         "status": "passed",
-        "durationMs": 3359,
+        "durationMs": 3295,
         "errorCount": 0
       },
       {
         "status": "passed",
-        "durationMs": 3884,
+        "durationMs": 3338,
         "errorCount": 0
       },
       {
         "status": "passed",
-        "durationMs": 3343,
+        "durationMs": 3313,
         "errorCount": 0
       }
     ],
@@ -1905,7 +1905,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 11356,
+        "durationMs": 11827,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -1917,7 +1917,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11378,
+        "durationMs": 11345,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -1929,7 +1929,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11316,
+        "durationMs": 11335,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -1953,7 +1953,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 281,
+        "durationMs": 275,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Show details' })\n\n\n   5 |   page.setDefaultTimeout(150);\n   6 |   // @step\n>  7 |   await page.getByRole(\"button\", { name: \"Show details\" }).click();\n     |                                                            ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"order-date\")).toHaveText(\"11 Dec 2026\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b09__short-timeout.spec.ts:7:60",
@@ -1962,7 +1962,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 258,
+        "durationMs": 249,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Show details' })\n\n\n   5 |   page.setDefaultTimeout(150);\n   6 |   // @step\n>  7 |   await page.getByRole(\"button\", { name: \"Show details\" }).click();\n     |                                                            ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"order-date\")).toHaveText(\"11 Dec 2026\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b09__short-timeout.spec.ts:7:60",
@@ -1971,7 +1971,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 254,
+        "durationMs": 246,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Show details' })\n\n\n   5 |   page.setDefaultTimeout(150);\n   6 |   // @step\n>  7 |   await page.getByRole(\"button\", { name: \"Show details\" }).click();\n     |                                                            ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"order-date\")).toHaveText(\"11 Dec 2026\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b09__short-timeout.spec.ts:7:60",
@@ -1988,31 +1988,31 @@
     "label": "broken",
     "variant": "fragile-selector",
     "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: navigation",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 8164,
+        "durationMs": 8150,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n  4 |   await page.goto(\"/orders\");\n  5 |   // @step\n> 6 |   await page.locator(\"#btn-primary-7f3a\").click();\n    |                                           ^\n  7 |   // @assert\n  8 |   await expect(page.getByTestId(\"order-date\")).toHaveText(\"11 Dec 2026\");\n  9 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b09__fragile-selector.spec.ts:6:43",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8115,
+        "durationMs": 8109,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n  4 |   await page.goto(\"/orders\");\n  5 |   // @step\n> 6 |   await page.locator(\"#btn-primary-7f3a\").click();\n    |                                           ^\n  7 |   // @assert\n  8 |   await expect(page.getByTestId(\"order-date\")).toHaveText(\"11 Dec 2026\");\n  9 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b09__fragile-selector.spec.ts:6:43",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8125,
+        "durationMs": 8098,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n  4 |   await page.goto(\"/orders\");\n  5 |   // @step\n> 6 |   await page.locator(\"#btn-primary-7f3a\").click();\n    |                                           ^\n  7 |   // @assert\n  8 |   await expect(page.getByTestId(\"order-date\")).toHaveText(\"11 Dec 2026\");\n  9 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b09__fragile-selector.spec.ts:6:43",
         "line": 6,
         "matchesSymptom": false
@@ -2027,31 +2027,31 @@
     "label": "broken",
     "variant": "fails-early",
     "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: navigation",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 8112,
+        "durationMs": 8097,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  3 | test(\"order date shows the right month\", async ({ page }) => {\n  4 |   await page.goto(\"/orders\");\n> 5 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  6 |   // @step\n  7 |   await page.getByRole(\"button\", { name: \"Show details\" }).click();\n  8 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b09__fails-early.spec.ts:5:62",
         "line": 5,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8102,
+        "durationMs": 8099,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  3 | test(\"order date shows the right month\", async ({ page }) => {\n  4 |   await page.goto(\"/orders\");\n> 5 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  6 |   // @step\n  7 |   await page.getByRole(\"button\", { name: \"Show details\" }).click();\n  8 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b09__fails-early.spec.ts:5:62",
         "line": 5,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8114,
+        "durationMs": 8111,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  3 | test(\"order date shows the right month\", async ({ page }) => {\n  4 |   await page.goto(\"/orders\");\n> 5 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  6 |   // @step\n  7 |   await page.getByRole(\"button\", { name: \"Show details\" }).click();\n  8 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b09__fails-early.spec.ts:5:62",
         "line": 5,
         "matchesSymptom": false
@@ -2070,7 +2070,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 11886,
+        "durationMs": 11348,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByTestId('task-row-write-docs')\nExpected: 0\nReceived: 1\nTimeout:  8000ms",
@@ -2082,7 +2082,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11447,
+        "durationMs": 11318,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByTestId('task-row-write-docs')\nExpected: 0\nReceived: 1\nTimeout:  8000ms",
@@ -2094,7 +2094,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11370,
+        "durationMs": 11344,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByTestId('task-row-write-docs')\nExpected: 0\nReceived: 1\nTimeout:  8000ms",
@@ -2108,17 +2108,17 @@
     "fixedRuns": [
       {
         "status": "passed",
-        "durationMs": 3344,
+        "durationMs": 3292,
         "errorCount": 0
       },
       {
         "status": "passed",
-        "durationMs": 3356,
+        "durationMs": 3348,
         "errorCount": 0
       },
       {
         "status": "passed",
-        "durationMs": 3345,
+        "durationMs": 3328,
         "errorCount": 0
       }
     ],
@@ -2134,7 +2134,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 11875,
+        "durationMs": 11341,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -2146,7 +2146,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11357,
+        "durationMs": 11836,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -2158,7 +2158,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11387,
+        "durationMs": 11323,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -2182,7 +2182,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 255,
+        "durationMs": 252,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Delete Write docs' })\n\n\n   5 |   page.setDefaultTimeout(150);\n   6 |   // @step\n>  7 |   await page.getByRole(\"button\", { name: \"Delete Write docs\" }).click();\n     |                                                                 ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"task-row-write-docs\")).toHaveCount(0);\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b10__short-timeout.spec.ts:7:65",
@@ -2191,7 +2191,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 283,
+        "durationMs": 264,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Delete Write docs' })\n\n\n   5 |   page.setDefaultTimeout(150);\n   6 |   // @step\n>  7 |   await page.getByRole(\"button\", { name: \"Delete Write docs\" }).click();\n     |                                                                 ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"task-row-write-docs\")).toHaveCount(0);\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b10__short-timeout.spec.ts:7:65",
@@ -2200,7 +2200,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 271,
+        "durationMs": 256,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Delete Write docs' })\n\n\n   5 |   page.setDefaultTimeout(150);\n   6 |   // @step\n>  7 |   await page.getByRole(\"button\", { name: \"Delete Write docs\" }).click();\n     |                                                                 ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"task-row-write-docs\")).toHaveCount(0);\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b10__short-timeout.spec.ts:7:65",
@@ -2217,31 +2217,31 @@
     "label": "broken",
     "variant": "fragile-selector",
     "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: navigation",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 8118,
+        "durationMs": 8104,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n  4 |   await page.goto(\"/tasks\");\n  5 |   // @step\n> 6 |   await page.locator(\"#btn-primary-7f3a\").click();\n    |                                           ^\n  7 |   // @assert\n  8 |   await expect(page.getByTestId(\"task-row-write-docs\")).toHaveCount(0);\n  9 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b10__fragile-selector.spec.ts:6:43",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8110,
+        "durationMs": 8098,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n  4 |   await page.goto(\"/tasks\");\n  5 |   // @step\n> 6 |   await page.locator(\"#btn-primary-7f3a\").click();\n    |                                           ^\n  7 |   // @assert\n  8 |   await expect(page.getByTestId(\"task-row-write-docs\")).toHaveCount(0);\n  9 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b10__fragile-selector.spec.ts:6:43",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8134,
+        "durationMs": 8109,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n  4 |   await page.goto(\"/tasks\");\n  5 |   // @step\n> 6 |   await page.locator(\"#btn-primary-7f3a\").click();\n    |                                           ^\n  7 |   // @assert\n  8 |   await expect(page.getByTestId(\"task-row-write-docs\")).toHaveCount(0);\n  9 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b10__fragile-selector.spec.ts:6:43",
         "line": 6,
         "matchesSymptom": false
@@ -2256,31 +2256,31 @@
     "label": "broken",
     "variant": "fails-early",
     "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: navigation",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 8117,
+        "durationMs": 8103,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  3 | test(\"deleting a task removes that task\", async ({ page }) => {\n  4 |   await page.goto(\"/tasks\");\n> 5 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  6 |   // @step\n  7 |   await page.getByRole(\"button\", { name: \"Delete Write docs\" }).click();\n  8 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b10__fails-early.spec.ts:5:62",
         "line": 5,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8138,
+        "durationMs": 8094,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  3 | test(\"deleting a task removes that task\", async ({ page }) => {\n  4 |   await page.goto(\"/tasks\");\n> 5 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  6 |   // @step\n  7 |   await page.getByRole(\"button\", { name: \"Delete Write docs\" }).click();\n  8 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b10__fails-early.spec.ts:5:62",
         "line": 5,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8140,
+        "durationMs": 8113,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  3 | test(\"deleting a task removes that task\", async ({ page }) => {\n  4 |   await page.goto(\"/tasks\");\n> 5 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  6 |   // @step\n  7 |   await page.getByRole(\"button\", { name: \"Delete Write docs\" }).click();\n  8 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b10__fails-early.spec.ts:5:62",
         "line": 5,
         "matchesSymptom": false
@@ -2299,7 +2299,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 11376,
+        "durationMs": 11357,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('save-status')\nExpected: \"Saved\"\nReceived: \"Error: invalid name\"\nTimeout:  8000ms",
@@ -2311,7 +2311,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 12336,
+        "durationMs": 11317,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('save-status')\nExpected: \"Saved\"\nReceived: \"Error: invalid name\"\nTimeout:  8000ms",
@@ -2323,7 +2323,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11893,
+        "durationMs": 11836,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('save-status')\nExpected: \"Saved\"\nReceived: \"Error: invalid name\"\nTimeout:  8000ms",
@@ -2337,17 +2337,17 @@
     "fixedRuns": [
       {
         "status": "passed",
-        "durationMs": 3855,
+        "durationMs": 3368,
         "errorCount": 0
       },
       {
         "status": "passed",
-        "durationMs": 3323,
+        "durationMs": 4320,
         "errorCount": 0
       },
       {
         "status": "passed",
-        "durationMs": 3340,
+        "durationMs": 3824,
         "errorCount": 0
       }
     ],
@@ -2363,7 +2363,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 11347,
+        "durationMs": 11350,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -2375,7 +2375,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11839,
+        "durationMs": 11330,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -2387,7 +2387,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 11408,
+        "durationMs": 11375,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -2407,31 +2407,31 @@
     "label": "broken",
     "variant": "short-timeout",
     "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: navigation",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 261,
+        "durationMs": 238,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.fill: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByTestId('name-input')\n\n\n  4 |   await page.goto(\"/profile\");\n  5 |   page.setDefaultTimeout(150);\n> 6 |   await page.getByTestId(\"name-input\").fill(\"O'Brien\");\n    |                                        ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Save profile\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b11__short-timeout.spec.ts:6:40",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 247,
+        "durationMs": 245,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.fill: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByTestId('name-input')\n\n\n  4 |   await page.goto(\"/profile\");\n  5 |   page.setDefaultTimeout(150);\n> 6 |   await page.getByTestId(\"name-input\").fill(\"O'Brien\");\n    |                                        ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Save profile\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b11__short-timeout.spec.ts:6:40",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 265,
+        "durationMs": 240,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.fill: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByTestId('name-input')\n\n\n  4 |   await page.goto(\"/profile\");\n  5 |   page.setDefaultTimeout(150);\n> 6 |   await page.getByTestId(\"name-input\").fill(\"O'Brien\");\n    |                                        ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Save profile\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b11__short-timeout.spec.ts:6:40",
         "line": 6,
         "matchesSymptom": false
@@ -2450,7 +2450,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 10442,
+        "durationMs": 9911,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await page.getByTestId(\"name-input\").fill(\"O'Brien\");\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"save-status\")).toHaveText(\"Saved\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b11__fragile-selector.spec.ts:7:43",
@@ -2459,7 +2459,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 9433,
+        "durationMs": 11437,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await page.getByTestId(\"name-input\").fill(\"O'Brien\");\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"save-status\")).toHaveText(\"Saved\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b11__fragile-selector.spec.ts:7:43",
@@ -2468,7 +2468,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 9450,
+        "durationMs": 10425,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n   5 |   await page.getByTestId(\"name-input\").fill(\"O'Brien\");\n   6 |   // @step\n>  7 |   await page.locator(\"#btn-primary-7f3a\").click();\n     |                                           ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"save-status\")).toHaveText(\"Saved\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b11__fragile-selector.spec.ts:7:43",
@@ -2485,31 +2485,31 @@
     "label": "broken",
     "variant": "fails-early",
     "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: navigation",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 10930,
+        "durationMs": 11430,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/profile\");\n  5 |   await page.getByTestId(\"name-input\").fill(\"O'Brien\");\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Save profile\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b11__fails-early.spec.ts:6:62",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 10451,
+        "durationMs": 11443,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/profile\");\n  5 |   await page.getByTestId(\"name-input\").fill(\"O'Brien\");\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Save profile\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b11__fails-early.spec.ts:6:62",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 10441,
+        "durationMs": 9905,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  4 |   await page.goto(\"/profile\");\n  5 |   await page.getByTestId(\"name-input\").fill(\"O'Brien\");\n> 6 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  7 |   // @step\n  8 |   await page.getByRole(\"button\", { name: \"Save profile\" }).click();\n  9 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b11__fails-early.spec.ts:6:62",
         "line": 6,
         "matchesSymptom": false
@@ -2528,7 +2528,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 10463,
+        "durationMs": 9417,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('char-counter')\nExpected: \"5/140\"\nReceived: \"6/140\"\nTimeout:  8000ms",
@@ -2540,7 +2540,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 9961,
+        "durationMs": 9401,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('char-counter')\nExpected: \"5/140\"\nReceived: \"6/140\"\nTimeout:  8000ms",
@@ -2552,7 +2552,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 9444,
+        "durationMs": 11416,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('char-counter')\nExpected: \"5/140\"\nReceived: \"6/140\"\nTimeout:  8000ms",
@@ -2566,17 +2566,17 @@
     "fixedRuns": [
       {
         "status": "passed",
-        "durationMs": 2440,
+        "durationMs": 1920,
         "errorCount": 0
       },
       {
         "status": "passed",
-        "durationMs": 1939,
+        "durationMs": 1904,
         "errorCount": 0
       },
       {
         "status": "passed",
-        "durationMs": 2450,
+        "durationMs": 2904,
         "errorCount": 0
       }
     ],
@@ -2592,7 +2592,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 10446,
+        "durationMs": 9904,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -2604,7 +2604,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 9930,
+        "durationMs": 9407,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -2616,7 +2616,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 10943,
+        "durationMs": 10907,
         "errorCount": 1,
         "kind": "assertion",
         "message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('site-footer')\nExpected: \"Shopbox v2.0\"\nReceived: \"Shopbox v1.4\"\nTimeout:  8000ms",
@@ -2640,7 +2640,7 @@
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 273,
+        "durationMs": 239,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.fill: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByTestId('post-input')\n\n\n   5 |   page.setDefaultTimeout(150);\n   6 |   // @step\n>  7 |   await page.getByTestId(\"post-input\").fill(\"hello\");\n     |                                        ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"char-counter\")).toHaveText(\"5/140\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b12__short-timeout.spec.ts:7:40",
@@ -2649,7 +2649,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 273,
+        "durationMs": 253,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.fill: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByTestId('post-input')\n\n\n   5 |   page.setDefaultTimeout(150);\n   6 |   // @step\n>  7 |   await page.getByTestId(\"post-input\").fill(\"hello\");\n     |                                        ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"char-counter\")).toHaveText(\"5/140\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b12__short-timeout.spec.ts:7:40",
@@ -2658,7 +2658,7 @@
       },
       {
         "status": "failed",
-        "durationMs": 258,
+        "durationMs": 238,
         "errorCount": 1,
         "kind": "timeout",
         "message": "TimeoutError: locator.fill: Timeout 150ms exceeded.\nCall log:\n  - waiting for getByTestId('post-input')\n\n\n   5 |   page.setDefaultTimeout(150);\n   6 |   // @step\n>  7 |   await page.getByTestId(\"post-input\").fill(\"hello\");\n     |                                        ^\n   8 |   // @assert\n   9 |   await expect(page.getByTestId(\"char-counter\")).toHaveText(\"5/140\");\n  10 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b12__short-timeout.spec.ts:7:40",
@@ -2675,31 +2675,31 @@
     "label": "broken",
     "variant": "fragile-selector",
     "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: navigation",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 8167,
+        "durationMs": 8111,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n  4 |   await page.goto(\"/post\");\n  5 |   // @step\n> 6 |   await page.locator(\"#btn-primary-7f3a\").click();\n    |                                           ^\n  7 |   // @assert\n  8 |   await expect(page.getByTestId(\"char-counter\")).toHaveText(\"5/140\");\n  9 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b12__fragile-selector.spec.ts:6:43",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8105,
+        "durationMs": 8096,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n  4 |   await page.goto(\"/post\");\n  5 |   // @step\n> 6 |   await page.locator(\"#btn-primary-7f3a\").click();\n    |                                           ^\n  7 |   // @assert\n  8 |   await expect(page.getByTestId(\"char-counter\")).toHaveText(\"5/140\");\n  9 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b12__fragile-selector.spec.ts:6:43",
         "line": 6,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8114,
+        "durationMs": 8093,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('#btn-primary-7f3a')\n\n\n  4 |   await page.goto(\"/post\");\n  5 |   // @step\n> 6 |   await page.locator(\"#btn-primary-7f3a\").click();\n    |                                           ^\n  7 |   // @assert\n  8 |   await expect(page.getByTestId(\"char-counter\")).toHaveText(\"5/140\");\n  9 | });\n    at /home/ubuntu/work/reproproof/bench/corpus/b12__fragile-selector.spec.ts:6:43",
         "line": 6,
         "matchesSymptom": false
@@ -2714,31 +2714,31 @@
     "label": "broken",
     "variant": "fails-early",
     "verdict": "WRONG_REASON",
-    "reason": "red 3/3 but not for the reported symptom: navigation",
+    "reason": "red 3/3 but not for the reported symptom: timeout",
     "buggyRuns": [
       {
         "status": "failed",
-        "durationMs": 8114,
+        "durationMs": 8096,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  3 | test(\"character counter matches the text length\", async ({ page }) => {\n  4 |   await page.goto(\"/post\");\n> 5 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  6 |   // @step\n  7 |   await page.getByTestId(\"post-input\").fill(\"hello\");\n  8 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b12__fails-early.spec.ts:5:62",
         "line": 5,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8109,
+        "durationMs": 8099,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  3 | test(\"character counter matches the text length\", async ({ page }) => {\n  4 |   await page.goto(\"/post\");\n> 5 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  6 |   // @step\n  7 |   await page.getByTestId(\"post-input\").fill(\"hello\");\n  8 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b12__fails-early.spec.ts:5:62",
         "line": 5,
         "matchesSymptom": false
       },
       {
         "status": "failed",
-        "durationMs": 8126,
+        "durationMs": 8095,
         "errorCount": 1,
-        "kind": "navigation",
+        "kind": "timeout",
         "message": "TimeoutError: locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Accept cookies' })\n\n\n  3 | test(\"character counter matches the text length\", async ({ page }) => {\n  4 |   await page.goto(\"/post\");\n> 5 |   await page.getByRole(\"button\", { name: \"Accept cookies\" }).click();\n    |                                                              ^\n  6 |   // @step\n  7 |   await page.getByTestId(\"post-input\").fill(\"hello\");\n  8 |   // @assert\n    at /home/ubuntu/work/reproproof/bench/corpus/b12__fails-early.spec.ts:5:62",
         "line": 5,
         "matchesSymptom": false

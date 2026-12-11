@@ -1,0 +1,1046 @@
+<!doctype html><meta charset="utf-8"><title>ReproProof report</title>
+<style>body{font-family:system-ui;max-width:1100px;margin:24px auto;padding:0 16px}table{border-collapse:collapse;width:100%;margin:12px 0}
+td,th{border:1px solid #ddd;padding:6px 8px;font-size:13px;vertical-align:top;text-align:left}pre{white-space:pre-wrap;background:#f5f5f5;padding:8px}</style>
+<h1>ReproProof report</h1><p>baseline = the documented single-run rule (red on first run = Reproduced), re-implemented here; it is not Vera's product.</p>
+<h2>Labelled corpus (n=60, 12 correct repro tests)</h2><table><tr><th>rule</th><th>accepted</th><th>true accepts</th><th>false accepts</th><th>false rejects</th></tr>
+<tr><td>single-run (documented rule, re-implemented)</td><td>60</td><td>12</td><td>48</td><td>0</td></tr>
+<tr><td>ReproProof</td><td>12</td><td>12</td><td>0</td><td>0</td></tr></table>
+<h2>AI-generated tests</h2><p><b>PENDING.</b> bench/generated is empty: milestone M4 (Claude test generation) did not run</p>
+<h2>Every corpus test</h2>
+<table><tr><th>test</th><th>variant</th><th>label</th><th>single-run rule</th><th>ReproProof</th><th>why</th></tr><tr>
+<td>b01__correct.spec.ts</td><td>correct</td><td>correct</td>
+<td>Reproduced</td>
+<td><b style="color:#15803d">VERIFIED</b></td>
+<td>red 3/3 on the bug at the symptom element, green 3/3 on the fix<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: green, green, green
+getByTestId('cart-total')
+expected: $37.00
+received: $40.00
+</pre></details></td></tr>
+<tr>
+<td>b01__unrelated-assertion.spec.ts</td><td>unrelated-assertion</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: assertion on getByTestId('site-footer')<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: not run
+getByTestId('site-footer')
+expected: Shopbox v2.0
+received: Shopbox v1.4
+</pre></details></td></tr>
+<tr>
+<td>b01__short-timeout.spec.ts</td><td>short-timeout</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 150ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Remove Pen' })
+    - locator resolved to &lt;button id="btn-remove-pen-fkyi"&gt;Remove Pen&lt;/button&gt;
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not stable
+    - retrying click action
+    - waiting 20ms
+    - waiting for element to be visible, enabled and stable
+    - element is not stable
+  - retrying click action
+    - waiting 100ms
+
+
+   6 |   await expect(page.getByTestId("cart-total")).toHaveText("$40.00");
+   7 |   // @step
+&gt;</pre></details></td></tr>
+<tr>
+<td>b01__fragile-selector.spec.ts</td><td>fragile-selector</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator('#btn-primary-7f3a')
+
+
+   5 |   await expect(page.getByTestId("cart-total")).toHaveText("$40.00");
+   6 |   // @step
+&gt;  7 |   await page.locator("#btn-primary-7f3a").click();
+     |                                           ^
+   8 |   // @assert
+   9 |   await expect(page.getByTestId("cart-total")).toHaveText("$37.00");
+  10 | });
+    at /home/ubuntu/work/reproproof/bench/corpus/b01__fragile-selector.spec.ts:7:43</pre></details></td></tr>
+<tr>
+<td>b01__fails-early.spec.ts</td><td>fails-early</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Accept cookies' })
+
+
+  4 |   await page.goto("/cart");
+  5 |   await expect(page.getByTestId("cart-total")).toHaveText("$40.00");
+&gt; 6 |   await page.getByRole("button", { name: "Accept cookies" }).click();
+    |                                                              ^
+  7 |   // @step
+  8 |   await page.getByRole("button", { name: "Remove Pen" }).click();
+  9 |   // @assert
+    at /home/ubuntu/work/reproproof/bench/corpus/b01__fails-early.spec.ts:6:62</pre></details></td></tr>
+<tr>
+<td>b02__correct.spec.ts</td><td>correct</td><td>correct</td>
+<td>Reproduced</td>
+<td><b style="color:#15803d">VERIFIED</b></td>
+<td>red 3/3 on the bug at the symptom element, green 3/3 on the fix<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: green, green, green
+getByTestId('order-total')
+expected: $90.00
+received: $99.00
+</pre></details></td></tr>
+<tr>
+<td>b02__unrelated-assertion.spec.ts</td><td>unrelated-assertion</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: assertion on getByTestId('site-footer')<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: not run
+getByTestId('site-footer')
+expected: Shopbox v2.0
+received: Shopbox v1.4
+</pre></details></td></tr>
+<tr>
+<td>b02__short-timeout.spec.ts</td><td>short-timeout</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.fill: Timeout 150ms exceeded.
+Call log:
+  - waiting for getByTestId('coupon-input')
+
+
+  4 |   await page.goto("/checkout");
+  5 |   page.setDefaultTimeout(150);
+&gt; 6 |   await page.getByTestId("coupon-input").fill("SAVE10");
+    |                                          ^
+  7 |   // @step
+  8 |   await page.getByRole("button", { name: "Apply" }).click();
+  9 |   // @assert
+    at /home/ubuntu/work/reproproof/bench/corpus/b02__short-timeout.spec.ts:6:42</pre></details></td></tr>
+<tr>
+<td>b02__fragile-selector.spec.ts</td><td>fragile-selector</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator('#btn-primary-7f3a')
+
+
+   5 |   await page.getByTestId("coupon-input").fill("SAVE10");
+   6 |   // @step
+&gt;  7 |   await page.locator("#btn-primary-7f3a").click();
+     |                                           ^
+   8 |   // @assert
+   9 |   await expect(page.getByTestId("order-total")).toHaveText("$90.00");
+  10 | });
+    at /home/ubuntu/work/reproproof/bench/corpus/b02__fragile-selector.spec.ts:7:43</pre></details></td></tr>
+<tr>
+<td>b02__fails-early.spec.ts</td><td>fails-early</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Accept cookies' })
+
+
+  4 |   await page.goto("/checkout");
+  5 |   await page.getByTestId("coupon-input").fill("SAVE10");
+&gt; 6 |   await page.getByRole("button", { name: "Accept cookies" }).click();
+    |                                                              ^
+  7 |   // @step
+  8 |   await page.getByRole("button", { name: "Apply" }).click();
+  9 |   // @assert
+    at /home/ubuntu/work/reproproof/bench/corpus/b02__fails-early.spec.ts:6:62</pre></details></td></tr>
+<tr>
+<td>b03__correct.spec.ts</td><td>correct</td><td>correct</td>
+<td>Reproduced</td>
+<td><b style="color:#15803d">VERIFIED</b></td>
+<td>red 3/3 on the bug at the symptom element, green 3/3 on the fix<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: green, green, green
+getByTestId('qty')
+expected: 3
+received: 4
+</pre></details></td></tr>
+<tr>
+<td>b03__unrelated-assertion.spec.ts</td><td>unrelated-assertion</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: assertion on getByTestId('site-footer')<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: not run
+getByTestId('site-footer')
+expected: Shopbox v2.0
+received: Shopbox v1.4
+</pre></details></td></tr>
+<tr>
+<td>b03__short-timeout.spec.ts</td><td>short-timeout</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 150ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Increase quantity' })
+
+
+  4 |   await page.goto("/product");
+  5 |   page.setDefaultTimeout(150);
+&gt; 6 |   await page.getByRole("button", { name: "Increase quantity" }).click();
+    |                                                                 ^
+  7 |   // @step
+  8 |   await page.getByRole("button", { name: "Increase quantity" }).click();
+  9 |   // @assert
+    at /home/ubuntu/work/reproproof/bench/corpus/b03__short-timeout.spec.ts:6:65</pre></details></td></tr>
+<tr>
+<td>b03__fragile-selector.spec.ts</td><td>fragile-selector</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator('#btn-primary-7f3a')
+
+
+   5 |   await page.getByRole("button", { name: "Increase quantity" }).click();
+   6 |   // @step
+&gt;  7 |   await page.locator("#btn-primary-7f3a").click();
+     |                                           ^
+   8 |   // @assert
+   9 |   await expect(page.getByTestId("qty")).toHaveText("3");
+  10 | });
+    at /home/ubuntu/work/reproproof/bench/corpus/b03__fragile-selector.spec.ts:7:43</pre></details></td></tr>
+<tr>
+<td>b03__fails-early.spec.ts</td><td>fails-early</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Accept cookies' })
+
+
+  4 |   await page.goto("/product");
+  5 |   await page.getByRole("button", { name: "Increase quantity" }).click();
+&gt; 6 |   await page.getByRole("button", { name: "Accept cookies" }).click();
+    |                                                              ^
+  7 |   // @step
+  8 |   await page.getByRole("button", { name: "Increase quantity" }).click();
+  9 |   // @assert
+    at /home/ubuntu/work/reproproof/bench/corpus/b03__fails-early.spec.ts:6:62</pre></details></td></tr>
+<tr>
+<td>b04__correct.spec.ts</td><td>correct</td><td>correct</td>
+<td>Reproduced</td>
+<td><b style="color:#15803d">VERIFIED</b></td>
+<td>red 3/3 on the bug at the symptom element, green 3/3 on the fix<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: green, green, green
+getByTestId('result-count')
+expected: 2 results
+received: 0 results
+</pre></details></td></tr>
+<tr>
+<td>b04__unrelated-assertion.spec.ts</td><td>unrelated-assertion</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: assertion on getByTestId('site-footer')<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: not run
+getByTestId('site-footer')
+expected: Shopbox v2.0
+received: Shopbox v1.4
+</pre></details></td></tr>
+<tr>
+<td>b04__short-timeout.spec.ts</td><td>short-timeout</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.fill: Timeout 150ms exceeded.
+Call log:
+  - waiting for getByTestId('search-input')
+
+
+   5 |   page.setDefaultTimeout(150);
+   6 |   // @step
+&gt;  7 |   await page.getByTestId("search-input").fill("apple");
+     |                                          ^
+   8 |   // @assert
+   9 |   await expect(page.getByTestId("result-count")).toHaveText("2 results");
+  10 | });
+    at /home/ubuntu/work/reproproof/bench/corpus/b04__short-timeout.spec.ts:7:42</pre></details></td></tr>
+<tr>
+<td>b04__fragile-selector.spec.ts</td><td>fragile-selector</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator('#btn-primary-7f3a')
+
+
+  4 |   await page.goto("/search");
+  5 |   // @step
+&gt; 6 |   await page.locator("#btn-primary-7f3a").click();
+    |                                           ^
+  7 |   // @assert
+  8 |   await expect(page.getByTestId("result-count")).toHaveText("2 results");
+  9 | });
+    at /home/ubuntu/work/reproproof/bench/corpus/b04__fragile-selector.spec.ts:6:43</pre></details></td></tr>
+<tr>
+<td>b04__fails-early.spec.ts</td><td>fails-early</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Accept cookies' })
+
+
+  3 | test("search is case-insensitive", async ({ page }) =&gt; {
+  4 |   await page.goto("/search");
+&gt; 5 |   await page.getByRole("button", { name: "Accept cookies" }).click();
+    |                                                              ^
+  6 |   // @step
+  7 |   await page.getByTestId("search-input").fill("apple");
+  8 |   // @assert
+    at /home/ubuntu/work/reproproof/bench/corpus/b04__fails-early.spec.ts:5:62</pre></details></td></tr>
+<tr>
+<td>b05__correct.spec.ts</td><td>correct</td><td>correct</td>
+<td>Reproduced</td>
+<td><b style="color:#15803d">VERIFIED</b></td>
+<td>red 3/3 on the bug at the symptom element, green 3/3 on the fix<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: green, green, green
+getByTestId('email-error')
+expected: 0
+received: 1
+</pre></details></td></tr>
+<tr>
+<td>b05__unrelated-assertion.spec.ts</td><td>unrelated-assertion</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: assertion on getByTestId('site-footer')<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: not run
+getByTestId('site-footer')
+expected: Shopbox v2.0
+received: Shopbox v1.4
+</pre></details></td></tr>
+<tr>
+<td>b05__short-timeout.spec.ts</td><td>short-timeout</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.fill: Timeout 150ms exceeded.
+Call log:
+  - waiting for getByTestId('email-input')
+
+
+  4 |   await page.goto("/signup");
+  5 |   page.setDefaultTimeout(150);
+&gt; 6 |   await page.getByTestId("email-input").fill("sam@example.io");
+    |                                         ^
+  7 |   // @step
+  8 |   await page.getByRole("button", { name: "Sign up" }).click();
+  9 |   // @assert
+    at /home/ubuntu/work/reproproof/bench/corpus/b05__short-timeout.spec.ts:6:41</pre></details></td></tr>
+<tr>
+<td>b05__fragile-selector.spec.ts</td><td>fragile-selector</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator('#btn-primary-7f3a')
+
+
+   5 |   await page.getByTestId("email-input").fill("sam@example.io");
+   6 |   // @step
+&gt;  7 |   await page.locator("#btn-primary-7f3a").click();
+     |                                           ^
+   8 |   // @assert
+   9 |   await expect(page.getByTestId("email-error")).toHaveCount(0);
+  10 | });
+    at /home/ubuntu/work/reproproof/bench/corpus/b05__fragile-selector.spec.ts:7:43</pre></details></td></tr>
+<tr>
+<td>b05__fails-early.spec.ts</td><td>fails-early</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Accept cookies' })
+
+
+  4 |   await page.goto("/signup");
+  5 |   await page.getByTestId("email-input").fill("sam@example.io");
+&gt; 6 |   await page.getByRole("button", { name: "Accept cookies" }).click();
+    |                                                              ^
+  7 |   // @step
+  8 |   await page.getByRole("button", { name: "Sign up" }).click();
+  9 |   // @assert
+    at /home/ubuntu/work/reproproof/bench/corpus/b05__fails-early.spec.ts:6:62</pre></details></td></tr>
+<tr>
+<td>b06__correct.spec.ts</td><td>correct</td><td>correct</td>
+<td>Reproduced</td>
+<td><b style="color:#15803d">VERIFIED</b></td>
+<td>red 3/3 on the bug at the symptom element, green 3/3 on the fix<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: green, green, green
+getByTestId('page-indicator')
+expected: Page 2 of 3
+received: Page 3 of 3
+</pre></details></td></tr>
+<tr>
+<td>b06__unrelated-assertion.spec.ts</td><td>unrelated-assertion</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: assertion on getByTestId('site-footer')<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: not run
+getByTestId('site-footer')
+expected: Shopbox v2.0
+received: Shopbox v1.4
+</pre></details></td></tr>
+<tr>
+<td>b06__short-timeout.spec.ts</td><td>short-timeout</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 150ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Next' })
+
+
+   5 |   page.setDefaultTimeout(150);
+   6 |   // @step
+&gt;  7 |   await page.getByRole("button", { name: "Next" }).click();
+     |                                                    ^
+   8 |   // @assert
+   9 |   await expect(page.getByTestId("page-indicator")).toHaveText("Page 2 of 3");
+  10 | });
+    at /home/ubuntu/work/reproproof/bench/corpus/b06__short-timeout.spec.ts:7:52</pre></details></td></tr>
+<tr>
+<td>b06__fragile-selector.spec.ts</td><td>fragile-selector</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator('#btn-primary-7f3a')
+
+
+  4 |   await page.goto("/list");
+  5 |   // @step
+&gt; 6 |   await page.locator("#btn-primary-7f3a").click();
+    |                                           ^
+  7 |   // @assert
+  8 |   await expect(page.getByTestId("page-indicator")).toHaveText("Page 2 of 3");
+  9 | });
+    at /home/ubuntu/work/reproproof/bench/corpus/b06__fragile-selector.spec.ts:6:43</pre></details></td></tr>
+<tr>
+<td>b06__fails-early.spec.ts</td><td>fails-early</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Accept cookies' })
+
+
+  3 | test("Next goes to page 2", async ({ page }) =&gt; {
+  4 |   await page.goto("/list");
+&gt; 5 |   await page.getByRole("button", { name: "Accept cookies" }).click();
+    |                                                              ^
+  6 |   // @step
+  7 |   await page.getByRole("button", { name: "Next" }).click();
+  8 |   // @assert
+    at /home/ubuntu/work/reproproof/bench/corpus/b06__fails-early.spec.ts:5:62</pre></details></td></tr>
+<tr>
+<td>b07__correct.spec.ts</td><td>correct</td><td>correct</td>
+<td>Reproduced</td>
+<td><b style="color:#15803d">VERIFIED</b></td>
+<td>red 3/3 on the bug at the symptom element, green 3/3 on the fix<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: green, green, green
+getByTestId('first-row')
+expected: Pen
+received: Book12
+</pre></details></td></tr>
+<tr>
+<td>b07__unrelated-assertion.spec.ts</td><td>unrelated-assertion</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: assertion on getByTestId('site-footer')<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: not run
+getByTestId('site-footer')
+expected: Shopbox v2.0
+received: Shopbox v1.4
+</pre></details></td></tr>
+<tr>
+<td>b07__short-timeout.spec.ts</td><td>short-timeout</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 150ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Sort by price' })
+
+
+   5 |   page.setDefaultTimeout(150);
+   6 |   // @step
+&gt;  7 |   await page.getByRole("button", { name: "Sort by price" }).click();
+     |                                                             ^
+   8 |   // @assert
+   9 |   await expect(page.getByTestId("first-row")).toContainText("Pen");
+  10 | });
+    at /home/ubuntu/work/reproproof/bench/corpus/b07__short-timeout.spec.ts:7:61</pre></details></td></tr>
+<tr>
+<td>b07__fragile-selector.spec.ts</td><td>fragile-selector</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator('#btn-primary-7f3a')
+
+
+  4 |   await page.goto("/table");
+  5 |   // @step
+&gt; 6 |   await page.locator("#btn-primary-7f3a").click();
+    |                                           ^
+  7 |   // @assert
+  8 |   await expect(page.getByTestId("first-row")).toContainText("Pen");
+  9 | });
+    at /home/ubuntu/work/reproproof/bench/corpus/b07__fragile-selector.spec.ts:6:43</pre></details></td></tr>
+<tr>
+<td>b07__fails-early.spec.ts</td><td>fails-early</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Accept cookies' })
+
+
+  3 | test("sorting by price puts the cheapest first", async ({ page }) =&gt; {
+  4 |   await page.goto("/table");
+&gt; 5 |   await page.getByRole("button", { name: "Accept cookies" }).click();
+    |                                                              ^
+  6 |   // @step
+  7 |   await page.getByRole("button", { name: "Sort by price" }).click();
+  8 |   // @assert
+    at /home/ubuntu/work/reproproof/bench/corpus/b07__fails-early.spec.ts:5:62</pre></details></td></tr>
+<tr>
+<td>b08__correct.spec.ts</td><td>correct</td><td>correct</td>
+<td>Reproduced</td>
+<td><b style="color:#15803d">VERIFIED</b></td>
+<td>red 3/3 on the bug at the symptom element, green 3/3 on the fix<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: green, green, green
+getByTestId('dark-toggle')
+expected: checked
+received: unchecked
+</pre></details></td></tr>
+<tr>
+<td>b08__unrelated-assertion.spec.ts</td><td>unrelated-assertion</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: assertion on getByTestId('site-footer')<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: not run
+getByTestId('site-footer')
+expected: Shopbox v2.0
+received: Shopbox v1.4
+</pre></details></td></tr>
+<tr>
+<td>b08__short-timeout.spec.ts</td><td>short-timeout</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.check: Timeout 150ms exceeded.
+Call log:
+  - waiting for getByTestId('dark-toggle')
+
+
+  4 |   await page.goto("/settings");
+  5 |   page.setDefaultTimeout(150);
+&gt; 6 |   await page.getByTestId("dark-toggle").check();
+    |                                         ^
+  7 |   // @step
+  8 |   await page.getByRole("button", { name: "Save settings" }).click();
+  9 |   await expect(page.getByTestId("settings-status")).toHaveText("Saved");
+    at /home/ubuntu/work/reproproof/bench/corpus/b08__short-timeout.spec.ts:6:41</pre></details></td></tr>
+<tr>
+<td>b08__fragile-selector.spec.ts</td><td>fragile-selector</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator('#btn-primary-7f3a')
+
+
+   5 |   await page.getByTestId("dark-toggle").check();
+   6 |   // @step
+&gt;  7 |   await page.locator("#btn-primary-7f3a").click();
+     |                                           ^
+   8 |   await expect(page.getByTestId("settings-status")).toHaveText("Saved");
+   9 |   await page.reload();
+  10 |   // @assert
+    at /home/ubuntu/work/reproproof/bench/corpus/b08__fragile-selector.spec.ts:7:43</pre></details></td></tr>
+<tr>
+<td>b08__fails-early.spec.ts</td><td>fails-early</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Accept cookies' })
+
+
+  4 |   await page.goto("/settings");
+  5 |   await page.getByTestId("dark-toggle").check();
+&gt; 6 |   await page.getByRole("button", { name: "Accept cookies" }).click();
+    |                                                              ^
+  7 |   // @step
+  8 |   await page.getByRole("button", { name: "Save settings" }).click();
+  9 |   await expect(page.getByTestId("settings-status")).toHaveText("Saved");
+    at /home/ubuntu/work/reproproof/bench/corpus/b08__fails-e</pre></details></td></tr>
+<tr>
+<td>b09__correct.spec.ts</td><td>correct</td><td>correct</td>
+<td>Reproduced</td>
+<td><b style="color:#15803d">VERIFIED</b></td>
+<td>red 3/3 on the bug at the symptom element, green 3/3 on the fix<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: green, green, green
+getByTestId('order-date')
+expected: 11 Dec 2026
+received: 11 Nov 2026
+</pre></details></td></tr>
+<tr>
+<td>b09__unrelated-assertion.spec.ts</td><td>unrelated-assertion</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: assertion on getByTestId('site-footer')<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: not run
+getByTestId('site-footer')
+expected: Shopbox v2.0
+received: Shopbox v1.4
+</pre></details></td></tr>
+<tr>
+<td>b09__short-timeout.spec.ts</td><td>short-timeout</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 150ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Show details' })
+
+
+   5 |   page.setDefaultTimeout(150);
+   6 |   // @step
+&gt;  7 |   await page.getByRole("button", { name: "Show details" }).click();
+     |                                                            ^
+   8 |   // @assert
+   9 |   await expect(page.getByTestId("order-date")).toHaveText("11 Dec 2026");
+  10 | });
+    at /home/ubuntu/work/reproproof/bench/corpus/b09__short-timeout.spec.ts:7:60</pre></details></td></tr>
+<tr>
+<td>b09__fragile-selector.spec.ts</td><td>fragile-selector</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator('#btn-primary-7f3a')
+
+
+  4 |   await page.goto("/orders");
+  5 |   // @step
+&gt; 6 |   await page.locator("#btn-primary-7f3a").click();
+    |                                           ^
+  7 |   // @assert
+  8 |   await expect(page.getByTestId("order-date")).toHaveText("11 Dec 2026");
+  9 | });
+    at /home/ubuntu/work/reproproof/bench/corpus/b09__fragile-selector.spec.ts:6:43</pre></details></td></tr>
+<tr>
+<td>b09__fails-early.spec.ts</td><td>fails-early</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Accept cookies' })
+
+
+  3 | test("order date shows the right month", async ({ page }) =&gt; {
+  4 |   await page.goto("/orders");
+&gt; 5 |   await page.getByRole("button", { name: "Accept cookies" }).click();
+    |                                                              ^
+  6 |   // @step
+  7 |   await page.getByRole("button", { name: "Show details" }).click();
+  8 |   // @assert
+    at /home/ubuntu/work/reproproof/bench/corpus/b09__fails-early.spec.ts:5:62</pre></details></td></tr>
+<tr>
+<td>b10__correct.spec.ts</td><td>correct</td><td>correct</td>
+<td>Reproduced</td>
+<td><b style="color:#15803d">VERIFIED</b></td>
+<td>red 3/3 on the bug at the symptom element, green 3/3 on the fix<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: green, green, green
+getByTestId('task-row-write-docs')
+expected: 0
+received: 1
+</pre></details></td></tr>
+<tr>
+<td>b10__unrelated-assertion.spec.ts</td><td>unrelated-assertion</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: assertion on getByTestId('site-footer')<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: not run
+getByTestId('site-footer')
+expected: Shopbox v2.0
+received: Shopbox v1.4
+</pre></details></td></tr>
+<tr>
+<td>b10__short-timeout.spec.ts</td><td>short-timeout</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 150ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Delete Write docs' })
+
+
+   5 |   page.setDefaultTimeout(150);
+   6 |   // @step
+&gt;  7 |   await page.getByRole("button", { name: "Delete Write docs" }).click();
+     |                                                                 ^
+   8 |   // @assert
+   9 |   await expect(page.getByTestId("task-row-write-docs")).toHaveCount(0);
+  10 | });
+    at /home/ubuntu/work/reproproof/bench/corpus/b10__short-timeout.spec.ts:7:65</pre></details></td></tr>
+<tr>
+<td>b10__fragile-selector.spec.ts</td><td>fragile-selector</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator('#btn-primary-7f3a')
+
+
+  4 |   await page.goto("/tasks");
+  5 |   // @step
+&gt; 6 |   await page.locator("#btn-primary-7f3a").click();
+    |                                           ^
+  7 |   // @assert
+  8 |   await expect(page.getByTestId("task-row-write-docs")).toHaveCount(0);
+  9 | });
+    at /home/ubuntu/work/reproproof/bench/corpus/b10__fragile-selector.spec.ts:6:43</pre></details></td></tr>
+<tr>
+<td>b10__fails-early.spec.ts</td><td>fails-early</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Accept cookies' })
+
+
+  3 | test("deleting a task removes that task", async ({ page }) =&gt; {
+  4 |   await page.goto("/tasks");
+&gt; 5 |   await page.getByRole("button", { name: "Accept cookies" }).click();
+    |                                                              ^
+  6 |   // @step
+  7 |   await page.getByRole("button", { name: "Delete Write docs" }).click();
+  8 |   // @assert
+    at /home/ubuntu/work/reproproof/bench/corpus/b10__fails-early.spec.ts:5:62</pre></details></td></tr>
+<tr>
+<td>b11__correct.spec.ts</td><td>correct</td><td>correct</td>
+<td>Reproduced</td>
+<td><b style="color:#15803d">VERIFIED</b></td>
+<td>red 3/3 on the bug at the symptom element, green 3/3 on the fix<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: green, green, green
+getByTestId('save-status')
+expected: Saved
+received: Error: invalid name
+</pre></details></td></tr>
+<tr>
+<td>b11__unrelated-assertion.spec.ts</td><td>unrelated-assertion</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: assertion on getByTestId('site-footer')<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: not run
+getByTestId('site-footer')
+expected: Shopbox v2.0
+received: Shopbox v1.4
+</pre></details></td></tr>
+<tr>
+<td>b11__short-timeout.spec.ts</td><td>short-timeout</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.fill: Timeout 150ms exceeded.
+Call log:
+  - waiting for getByTestId('name-input')
+
+
+  4 |   await page.goto("/profile");
+  5 |   page.setDefaultTimeout(150);
+&gt; 6 |   await page.getByTestId("name-input").fill("O'Brien");
+    |                                        ^
+  7 |   // @step
+  8 |   await page.getByRole("button", { name: "Save profile" }).click();
+  9 |   // @assert
+    at /home/ubuntu/work/reproproof/bench/corpus/b11__short-timeout.spec.ts:6:40</pre></details></td></tr>
+<tr>
+<td>b11__fragile-selector.spec.ts</td><td>fragile-selector</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator('#btn-primary-7f3a')
+
+
+   5 |   await page.getByTestId("name-input").fill("O'Brien");
+   6 |   // @step
+&gt;  7 |   await page.locator("#btn-primary-7f3a").click();
+     |                                           ^
+   8 |   // @assert
+   9 |   await expect(page.getByTestId("save-status")).toHaveText("Saved");
+  10 | });
+    at /home/ubuntu/work/reproproof/bench/corpus/b11__fragile-selector.spec.ts:7:43</pre></details></td></tr>
+<tr>
+<td>b11__fails-early.spec.ts</td><td>fails-early</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Accept cookies' })
+
+
+  4 |   await page.goto("/profile");
+  5 |   await page.getByTestId("name-input").fill("O'Brien");
+&gt; 6 |   await page.getByRole("button", { name: "Accept cookies" }).click();
+    |                                                              ^
+  7 |   // @step
+  8 |   await page.getByRole("button", { name: "Save profile" }).click();
+  9 |   // @assert
+    at /home/ubuntu/work/reproproof/bench/corpus/b11__fails-early.spec.ts:6:62</pre></details></td></tr>
+<tr>
+<td>b12__correct.spec.ts</td><td>correct</td><td>correct</td>
+<td>Reproduced</td>
+<td><b style="color:#15803d">VERIFIED</b></td>
+<td>red 3/3 on the bug at the symptom element, green 3/3 on the fix<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: green, green, green
+getByTestId('char-counter')
+expected: 5/140
+received: 6/140
+</pre></details></td></tr>
+<tr>
+<td>b12__unrelated-assertion.spec.ts</td><td>unrelated-assertion</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: assertion on getByTestId('site-footer')<details><summary>evidence</summary><pre>bug runs: red(assertion), red(assertion), red(assertion)
+fix runs: not run
+getByTestId('site-footer')
+expected: Shopbox v2.0
+received: Shopbox v1.4
+</pre></details></td></tr>
+<tr>
+<td>b12__short-timeout.spec.ts</td><td>short-timeout</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.fill: Timeout 150ms exceeded.
+Call log:
+  - waiting for getByTestId('post-input')
+
+
+   5 |   page.setDefaultTimeout(150);
+   6 |   // @step
+&gt;  7 |   await page.getByTestId("post-input").fill("hello");
+     |                                        ^
+   8 |   // @assert
+   9 |   await expect(page.getByTestId("char-counter")).toHaveText("5/140");
+  10 | });
+    at /home/ubuntu/work/reproproof/bench/corpus/b12__short-timeout.spec.ts:7:40</pre></details></td></tr>
+<tr>
+<td>b12__fragile-selector.spec.ts</td><td>fragile-selector</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator('#btn-primary-7f3a')
+
+
+  4 |   await page.goto("/post");
+  5 |   // @step
+&gt; 6 |   await page.locator("#btn-primary-7f3a").click();
+    |                                           ^
+  7 |   // @assert
+  8 |   await expect(page.getByTestId("char-counter")).toHaveText("5/140");
+  9 | });
+    at /home/ubuntu/work/reproproof/bench/corpus/b12__fragile-selector.spec.ts:6:43</pre></details></td></tr>
+<tr>
+<td>b12__fails-early.spec.ts</td><td>fails-early</td><td>broken</td>
+<td>Reproduced</td>
+<td><b style="color:#b45309">WRONG_REASON</b></td>
+<td>red 3/3 but not for the reported symptom: timeout<details><summary>evidence</summary><pre>bug runs: red(timeout), red(timeout), red(timeout)
+fix runs: not run
+
+expected: 
+received: 
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Accept cookies' })
+
+
+  3 | test("character counter matches the text length", async ({ page }) =&gt; {
+  4 |   await page.goto("/post");
+&gt; 5 |   await page.getByRole("button", { name: "Accept cookies" }).click();
+    |                                                              ^
+  6 |   // @step
+  7 |   await page.getByTestId("post-input").fill("hello");
+  8 |   // @assert
+    at /home/ubuntu/work/reproproof/bench/corpus/b12__fails-early.spec.ts:5:62</pre></details></td></tr></table>
